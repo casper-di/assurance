@@ -1,0 +1,16 @@
+.tag {
+  display: inline-flex; align-items: center; height: 28px; padding: 0 12px; border-radius: 80px;
+  border: var(--border-width) solid var(--color-border); font: 500 13px/1 var(--font-sans); color: var(--color-text);
+  text-decoration: none; white-space: nowrap;
+}
+a.tag:hover { background: var(--color-surface-muted); }
+.chip {
+  display: inline-flex; align-items: center; border-radius: 80px; background: none; cursor: pointer;
+  font: 500 13.5px/1 var(--font-sans); transition: background-color var(--duration-fast), color var(--duration-fast), border-color var(--duration-fast);
+}
+.accent { height: 36px; padding: 0 15px; border: 1px solid var(--color-accent); color: #fff; }
+.accent:hover { background: rgba(201, 162, 74, 0.18); }
+.accent.selected { background: var(--color-accent); color: #000; }
+.neutral { height: 30px; padding: 0 12px; font-size: 12.5px; border: 1px solid rgba(255, 255, 255, 0.22); color: #d9d9d9; }
+.neutral:hover { border-color: rgba(255, 255, 255, 0.55); color: #fff; }
+.neutral.selected { background: #fff; color: #000; border-color: #fff; }

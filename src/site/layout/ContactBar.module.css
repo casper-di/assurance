@@ -1,0 +1,5 @@
+.bar { display: none; }
+@media (max-width: 767px) {
+  .bar { position: fixed; z-index: 20; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: 1fr 1.5fr; gap: 8px; padding: 10px 16px calc(16px + env(safe-area-inset-bottom)); background: rgba(255, 255, 255, 0.96); border-top: 1px solid var(--color-border-subtle); }
+  .bar > * { height: 48px; justify-content: center; }
+}

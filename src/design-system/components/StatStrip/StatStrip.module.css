@@ -1,0 +1,15 @@
+.strip { border-bottom: 1px solid var(--color-border); }
+.list { max-width: var(--container-max); margin-inline: auto; padding-inline: var(--gutter); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.cell { padding: var(--space-5) var(--space-5) var(--space-5) 0; }
+.cell + .cell { padding-left: var(--space-5); border-left: 1px solid var(--color-border-subtle); }
+.value { font: 300 40px/1 var(--font-sans); letter-spacing: -0.03em; }
+.unit { font-size: 0.5em; letter-spacing: 0; }
+.label { margin-top: 10px; font: 500 13px/1.4 var(--font-sans); color: var(--color-text-muted); display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+@media (max-width: 767px) {
+  .list { grid-template-columns: 1fr 1fr; }
+  .cell { padding: var(--space-4) var(--space-3) var(--space-4) 0; }
+  .cell:nth-child(odd) { border-left: 0; padding-left: 0; }
+  .cell:nth-child(even) { padding-left: var(--space-3); border-left: 1px solid var(--color-border-subtle); }
+  .cell:nth-child(n + 3) { border-top: 1px solid var(--color-border-subtle); }
+  .value { font-size: 30px; }
+}
