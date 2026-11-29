@@ -1,3 +1,5 @@
+import { assetPath } from '@config/site';
+
 /** Textes éditables de la page d'accueil. */
 export const home = {
   hero: {
@@ -7,7 +9,7 @@ export const home = {
     cta: 'Demander un devis',
     callLabel: 'Appeler le cabinet',
     professionsLabel: 'Vous êtes',
-    image: { src: '/images/hero.jpg', alt: "Chantiers et grues à tour au bord de l'eau, sous un ciel couvert", credit: 'Photo : Fons Heijnsbroek, CC0' },
+    image: { src: assetPath('/images/hero.jpg'), alt: "Chantiers et grues à tour au bord de l'eau, sous un ciel couvert", credit: 'Photo : Fons Heijnsbroek, CC0' },
   },
   stats: [
     { value: '[XX]', unit: ' ans', label: "d'expérience en assurance construction [à valider]" },
@@ -29,7 +31,7 @@ export const home = {
     contactName: '[Prénom Nom]', contactRole: 'Votre interlocuteur · [fonction]',
     partnersLabel: 'Assureurs et garants partenaires [à valider]',
     partners: [] as { name: string; logo: string }[], // logos uniquement avec accord écrit
-    image: { src: '/images/marchand-de-biens.jpg', alt: 'Immeuble résidentiel récent à façade courbe' },
+    image: { src: assetPath('/images/marchand-de-biens.jpg'), alt: 'Immeuble résidentiel récent à façade courbe' },
   },
   professions: { eyebrow: 'Votre métier', title: 'Des garanties étudiées selon votre activité.' },
   process: {
