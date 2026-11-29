@@ -1,9 +1,10 @@
 // Vérifie les frontières entre couches (futurs packages du monorepo).
 // Règle : une couche ne peut importer que les couches listées dans ALLOWED.
 import { readdirSync, readFileSync, statSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import { join, relative, sep } from 'node:path';
 
-const SRC = new URL('../src/', import.meta.url).pathname;
+const SRC = fileURLToPath(new URL('../src/', import.meta.url));
 const ALLOWED = {
   'design-system': ['design-system'],
   lib: ['lib', 'config'],

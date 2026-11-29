@@ -12,6 +12,17 @@ npm run check                 # types + frontières entre couches
 npm run build
 ```
 
+## Déploiement sur GitHub Pages
+
+Le workflow `.github/workflows/deploy-pages.yml` publie automatiquement la branche `main`.
+Dans GitHub, ouvrez **Settings > Pages** puis sélectionnez **GitHub Actions** comme source.
+Le site sera publié à l'adresse `https://casper-di.github.io/assurance/`.
+
+GitHub Pages est statique : l'API locale `/api/lead` ne peut pas y fonctionner. Pour activer
+le formulaire, créez un endpoint HTTPS public (service de formulaires ou API serverless), puis
+ajoutez la variable de dépôt `NEXT_PUBLIC_LEAD_ENDPOINT` dans **Settings > Secrets and variables > Actions > Variables**.
+Cette valeur est visible dans le navigateur : n'y placez jamais de secret.
+
 ## Organisation
 
 ```

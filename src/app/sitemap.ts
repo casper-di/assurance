@@ -3,6 +3,8 @@ import { siteConfig } from '@config/site';
 import { routes } from '@config/routes';
 import { publishedGuarantees, publishedProfessions } from '@content/index';
 
+export const dynamic = 'force-static';
+
 /** Sitemap généré depuis les contenus publiés : une nouvelle garantie ou un nouveau métier y entre automatiquement. */
 export default function sitemap(): MetadataRoute.Sitemap {
   const u = (p: string) => `${siteConfig.url}${p === '/' ? '' : p}`;

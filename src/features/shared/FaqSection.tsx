@@ -1,5 +1,5 @@
 import { Accordion, Container, Section, SectionHeading } from '@ds/index';
-import { JsonLd } from '@lib/seo/JsonLd';
+import { JsonLd } from '@lib/seo/JsonLdComponent';
 import { faqLd } from '@lib/seo/jsonld';
 import type { FaqItem } from '@lib/types/content';
 

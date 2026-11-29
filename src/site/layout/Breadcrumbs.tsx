@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { JsonLd } from '@lib/seo/JsonLd';
+import { JsonLd } from '@lib/seo/JsonLdComponent';
 import { breadcrumbLd } from '@lib/seo/jsonld';
 import s from './Breadcrumbs.module.css';
 

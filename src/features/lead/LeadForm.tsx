@@ -1,5 +1,6 @@
 'use client';
 import { useRef, useState, type FocusEvent, type FormEvent } from 'react';
+import Link from 'next/link';
 import { Alert, Button, Checkbox, Input, Select, Textarea, useToast } from '@ds/index';
 import { routes } from '@config/routes';
 import { contact, telHref, publishedGuarantees } from '@content/index';
@@ -14,7 +15,7 @@ const PROFILE_OPTIONS = [
 ];
 const LABELS: Partial<Record<keyof LeadInput, string>> = { name: 'Nom', company: 'Société', email: 'E-mail', phone: 'Téléphone', profile: 'Activité', message: 'Message', consent: 'Accord' };
 
-type Status = 'idle' | 'sending' | 'success' | 'network' | 'server' | 'rate';
+type Status = 'idle' | 'sending' | 'success' | 'network' | 'server' | 'rate' | 'unavailable';
 
 /**
  * Formulaire de demande de devis.
@@ -84,11 +85,18 @@ export function LeadForm({ defaultGuarantee = '', source = '' }: { defaultGuaran
       focusFirst(errs);
       return;
     }
+    // GitHub Pages est un hébergement statique : l'API Next.js locale n'y existe pas.
+    // Un service de formulaires ou une API déployée séparément peut être fourni ici.
+    const endpoint = process.env.NEXT_PUBLIC_LEAD_ENDPOINT;
+    if (!endpoint) {
+      setStatus('unavailable');
+      return;
+    }
     setStatus('sending');
     const ctrl = new AbortController();
     const timer = window.setTimeout(() => ctrl.abort(), 15000);
     try {
-      const res = await fetch('/api/lead', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data), signal: ctrl.signal });
+      const res = await fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data), signal: ctrl.signal });
       if (res.status === 422) {
         const body = await res.json().catch(() => ({}));
         const serverErrs = (body.errors ?? {}) as LeadErrors;
@@ -132,6 +140,7 @@ export function LeadForm({ defaultGuarantee = '', source = '' }: { defaultGuaran
       {status === 'network' && <Alert tone="warning" title="La connexion a échoué" autoFocus>Vérifiez votre connexion puis renvoyez la demande : vos réponses sont conservées. Vous pouvez aussi appeler le {call}.</Alert>}
       {status === 'server' && <Alert tone="error" title="La demande n'a pas pu être enregistrée" autoFocus>Réessayez dans un instant ; vos réponses sont conservées. En cas d'urgence, appelez le {call}.</Alert>}
       {status === 'rate' && <Alert tone="info" title="Plusieurs demandes viennent d'être envoyées" autoFocus>Patientez une minute avant d'en envoyer une nouvelle, ou appelez le {call}.</Alert>}
+      {status === 'unavailable' && <Alert tone="info" title="L'envoi en ligne n'est pas encore configuré" autoFocus>Appelez le {call} ou utilisez l'adresse e-mail indiquée sur la page contact.</Alert>}
 
       <fieldset className={s.grid} disabled={status === 'sending'}>
         <legend className="visually-hidden">Coordonnées et opération</legend>
@@ -145,7 +154,7 @@ export function LeadForm({ defaultGuarantee = '', source = '' }: { defaultGuaran
         <Textarea id="message" label="Votre opération en quelques mots" rows={3} maxLength={2000} placeholder="Type d'opération, localisation, calendrier, budget estimé" error={errors.message} className={s.full} />
         <div className={s.full}>
           <Checkbox id="consent" error={errors.consent}>
-            J&apos;accepte que mes données soient utilisées pour traiter ma demande. Voir la <a href={routes.privacy()}>politique de confidentialité</a>. [Mention RGPD complète à fournir]
+            J&apos;accepte que mes données soient utilisées pour traiter ma demande. Voir la <Link href={routes.privacy()}>politique de confidentialité</Link>. [Mention RGPD complète à fournir]
           </Checkbox>
         </div>
         <div className={s.hp} aria-hidden="true"><label htmlFor="website">Site web</label><input id="website" name="website" tabIndex={-1} autoComplete="off" /></div>

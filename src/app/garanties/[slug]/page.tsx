@@ -4,7 +4,7 @@ import { Container, Section, SectionHeading, Tag, Text } from '@ds/index';
 import { SiteHeader, PageHeader } from '@site/index';
 import { routes } from '@config/routes';
 import { buildMetadata } from '@lib/seo/metadata';
-import { JsonLd } from '@lib/seo/JsonLd';
+import { JsonLd } from '@lib/seo/JsonLdComponent';
 import { serviceLd } from '@lib/seo/jsonld';
 import { getFaq, getGuarantee, getProfession, publishedGuarantees, RESERVE } from '@content/index';
 import { PhaseDiagram } from '@features/guarantees/PhaseDiagram';

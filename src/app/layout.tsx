@@ -5,7 +5,7 @@ import { siteConfig } from '@config/site';
 import { brand, contact, legal } from '@content/index';
 import { ContactBar, SiteFooter } from '@site/index';
 import { ToastProvider } from '@ds/index';
-import { JsonLd } from '@lib/seo/JsonLd';
+import { JsonLd } from '@lib/seo/JsonLdComponent';
 import { organizationLd, websiteLd } from '@lib/seo/jsonld';
 
 export const metadata: Metadata = {
