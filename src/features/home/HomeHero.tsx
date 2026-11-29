@@ -9,16 +9,16 @@ export function HomeHero() {
   const h = home.hero;
   return (
     <section aria-labelledby="hero-title" className={s.hero} data-theme="inverse">
-      <Image src={h.image.src} alt={h.image.alt} fill priority sizes="100vw" className={s.bg} />
+      <Image src={h.image.src} alt={h.image.alt} fill priority sizes="100vw" quality={90} className={s.bg} />
       <div className={s.veil} aria-hidden="true" />
       <SiteHeader overlay />
       <p className={s.credit}>{h.image.credit}</p>
       <div className={s.content}>
         <div className={s.main}>
-          <Text variant="intro" className={s.intro}>{h.intro}</Text>
           <h1 id="hero-title" className={s.title}>
             <span className={s.strong}>{h.titleStrong}</span> <span className={s.light}>{h.titleLight}</span>
           </h1>
+          <Text variant="intro" className={s.intro}>{h.intro}</Text>
           <div className={s.actions}>
             <LinkButton href={routes.quote()} variant="light">{h.cta}</LinkButton>
             <ContactPill href={telHref()} value={contact.phoneDisplay} label={h.callLabel} />

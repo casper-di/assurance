@@ -9,7 +9,7 @@ export const home = {
     cta: 'Demander un devis',
     callLabel: 'Appeler le cabinet',
     professionsLabel: 'Vous êtes',
-    image: { src: assetPath('/images/hero.jpg'), alt: "Chantiers et grues à tour au bord de l'eau, sous un ciel couvert", credit: 'Photo : Fons Heijnsbroek, CC0' },
+    image: { src: assetPath('/images/hero.jpg'), alt: "Vue aérienne d'un îlot de logements en construction entre des immeubles anciens, sous deux grues à tour", credit: "Image d'illustration" },
   },
   stats: [
     { value: '[XX]', unit: ' ans', label: "d'expérience en assurance construction [à valider]" },

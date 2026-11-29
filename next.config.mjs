@@ -7,7 +7,7 @@ const nextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
   // L'optimiseur d'images Next.js nécessite un serveur Node, absent sur Pages.
-  images: { unoptimized: true, formats: ['image/avif', 'image/webp'] },
+  images: { unoptimized: true, formats: ['image/avif', 'image/webp'], qualities: [75, 90] },
 };
 
 export default nextConfig;
