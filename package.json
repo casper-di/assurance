@@ -1,29 +1,38 @@
 {
-  "name": "assurances-construction",
-  "version": "0.1.0",
+  "name": "site-assurance-construction",
+  "version": "1.0.0",
   "private": true,
-  "description": "Site vitrine et génération de demandes — assurance construction et garanties financières.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
+    "lint": "eslint .",
     "typecheck": "tsc --noEmit",
-    "check:boundaries": "node scripts/check-boundaries.mjs",
-    "check": "npm run typecheck && npm run check:boundaries",
+    "format": "prettier --write \"src/**/*.{ts,tsx,css}\"",
+    "check": "npm run typecheck && npm run lint && npm run build",
     "check:links": "node scripts/check-links.mjs"
   },
   "dependencies": {
-    "@fontsource/lora": "^5.3.0",
-    "@fontsource/montserrat": "^5.3.0",
-    "next": "^16.4.6",
+    "@fontsource/lora": "^5.3.1",
+    "@fontsource/montserrat": "^5.3.1",
+    "next": "^16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "server-only": "^0.0.1"
+    "server-only": "^0.0.1",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^22",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
-    "typescript": "^5"
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.3",
+    "eslint-import-resolver-typescript": "^4.4.6",
+    "eslint-plugin-import": "^2.32.0",
+    "prettier": "^3.10.3",
+    "typescript": "^6.0.3"
+  },
+  "engines": {
+    "node": ">=20.9"
   }
 }

@@ -1,5 +1,0 @@
-.nav { font-size: 13px; color: var(--color-text-muted); }
-.nav ol { display: flex; flex-wrap: wrap; gap: 6px; }
-.nav li + li::before { content: '/'; margin-right: 6px; color: var(--color-border); }
-.nav a { text-decoration: none; }
-.nav a:hover { text-decoration: underline; }

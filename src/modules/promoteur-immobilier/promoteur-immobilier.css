@@ -1,0 +1,333 @@
+/* Styles propres à la page, limités à .pg-promoteur-immobilier. */
+:where(.pg-promoteur-immobilier) .explore {display:inline-flex;align-items:center;min-height:44px;gap:6px;text-decoration:none;color:#002934;font:600 13.5px/1.5 Montserrat,Arial,sans-serif}
+:where(.pg-promoteur-immobilier) .sec {padding:112px 0}
+:where(.pg-promoteur-immobilier) .sec-s {padding:80px 0}
+:where(.pg-promoteur-immobilier) .cols {display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;row-gap:32px}
+:where(.pg-promoteur-immobilier) .hdr {position:relative;z-index:3;height:80px;display:flex;align-items:center;gap:40px;padding:0 24px;background:#FFF;border-bottom:1px solid #E5E4E4}
+:where(.pg-promoteur-immobilier) .hdr .logo {font:600 20px/1 Montserrat,Arial,sans-serif;letter-spacing:.02em;text-decoration:none;color:#000;flex:0 0 auto}
+:where(.pg-promoteur-immobilier) .crumbs {display:flex;gap:10px;font:500 13px/1.3 Montserrat,Arial,sans-serif;color:#666}
+:where(.pg-promoteur-immobilier) .crumbs a {color:#666;text-decoration:none}
+:where(.pg-promoteur-immobilier) .crumbs a:hover {color:#000;text-decoration:underline}
+:where(.pg-promoteur-immobilier) .film {position:relative;margin:16px 16px 0;border-radius:12px;overflow:hidden;background:#080C0E;color:#FFF;display:flex;flex-direction:column}
+:where(.pg-promoteur-immobilier) .film .pic {position:relative;flex:1 1 auto;min-height:0;overflow:hidden}
+:where(.pg-promoteur-immobilier) .film .pic img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+:where(.pg-promoteur-immobilier) .film:hover .pic img {transform:scale(1.02)}
+:where(.pg-promoteur-immobilier) .film .foot {padding:40px 32px 40px;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:end}
+:where(.pg-promoteur-immobilier) .zoom img {transition:transform .6s}
+:where(.pg-promoteur-immobilier) .zoom:hover img {transform:scale(1.025)}
+:where(.pg-promoteur-immobilier) .ruled>li, :where(.pg-promoteur-immobilier) .ruled>div {border-top:1px solid #BFBFBF;padding:20px 0}
+:where(.pg-promoteur-immobilier) .ruled>li:last-child, :where(.pg-promoteur-immobilier) .ruled>div:last-child {border-bottom:1px solid #BFBFBF}
+:where(.pg-promoteur-immobilier) .on-dark .ruled>li, :where(.pg-promoteur-immobilier) .on-dark .ruled>div {border-color:rgba(255,255,255,.22)}
+:where(.pg-promoteur-immobilier) .ico {display:inline-flex;width:28px;height:28px;border-radius:50%;align-items:center;justify-content:center;flex:0 0 auto}
+:where(.pg-promoteur-immobilier) .ico.yes {background:#002934;color:#FFF}
+:where(.pg-promoteur-immobilier) .ico.no {border:1px solid #BFBFBF;color:#666}
+:where(.pg-promoteur-immobilier) .box {width:22px;height:22px;border:1.5px solid #002934;border-radius:4px;flex:0 0 auto;margin-top:1px}
+:where(.pg-promoteur-immobilier) .tl {position:relative}
+:where(.pg-promoteur-immobilier) .tl .axis {display:grid;font:500 13px/1.3 Montserrat,Arial,sans-serif;color:#666}
+:where(.pg-promoteur-immobilier) .tl .t-cap {font-size:14px;color:#333}
+:where(.pg-promoteur-immobilier) .tl .lane {display:grid;align-items:center;column-gap:0;min-height:56px;border-top:1px solid #E5E4E4}
+:where(.pg-promoteur-immobilier) .tl .bar {height:28px;border-radius:4px}
+:where(.pg-promoteur-immobilier) .inv {background:#1C1C1C;color:#FFF}
+:where(.pg-promoteur-immobilier) .sky {background:#DBE8EF}
+:where(.pg-promoteur-immobilier) .stat {font-weight:300;font-size:120px;line-height:.9;letter-spacing:-0.04em}
+:where(.pg-promoteur-immobilier) .pill-step {display:inline-flex;align-items:center;height:28px;padding:0 12px;border-radius:80px;font:600 12.5px/1 Montserrat,Arial,sans-serif}
+:where(.pg-promoteur-immobilier) .cardlink {display:block;text-decoration:none;color:inherit;transition:transform .2s}
+:where(.pg-promoteur-immobilier) .cardlink:hover {transform:translateY(-2px)}
+:where(.pg-promoteur-immobilier) .ulink {color:#002934;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+:where(.pg-promoteur-immobilier) .opt {display:flex;align-items:center;gap:14px;min-height:64px;padding:0 20px;border:1px solid #BFBFBF;border-radius:8px;font:500 15px/1.3 Montserrat,Arial,sans-serif;cursor:pointer;background:#FFF}
+:where(.pg-promoteur-immobilier) .opt.is-sel {border-color:#002934;box-shadow:0 0 0 1px #002934}
+:where(.pg-promoteur-immobilier) .opt .dot {width:20px;height:20px;border-radius:50%;border:1.5px solid #666;flex:0 0 auto}
+:where(.pg-promoteur-immobilier) .opt.is-sel .dot {border-color:#002934;background:radial-gradient(circle,#002934 0 5px,transparent 6px)}
+:where(.pg-promoteur-immobilier) .prog {display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+:where(.pg-promoteur-immobilier) .prog i {display:block;height:4px;border-radius:4px;background:#E5E4E4}
+:where(.pg-promoteur-immobilier) .prog i.on {background:#002934}
+:where(.pg-promoteur-immobilier) .state {font:600 12px/1 Montserrat,Arial,sans-serif;color:#666;border:1px dashed #BFBFBF;border-radius:80px;padding:8px 12px;display:inline-block}
+:where(.pg-promoteur-immobilier) .map {position:relative;border-radius:8px;overflow:hidden;background:#E9EEF0}
+:where(.pg-promoteur-immobilier) .toc a {display:flex;align-items:center;min-height:44px;text-decoration:none;color:#000;border-top:1px solid #E5E4E4;font-size:15px}
+:where(.pg-promoteur-immobilier) .toc a.is-active {font-weight:600;color:#002934}
+:where(.pg-promoteur-immobilier) .m .shell {padding:0 16px}
+:where(.pg-promoteur-immobilier) .m .sec {padding:56px 0}
+:where(.pg-promoteur-immobilier) .m .sec-s {padding:44px 0}
+:where(.pg-promoteur-immobilier) .m .cols {grid-template-columns:minmax(0,1fr)!important;row-gap:24px}
+:where(.pg-promoteur-immobilier) .m .cols>* {grid-column:auto!important;grid-row:auto!important}
+:where(.pg-promoteur-immobilier) .m .t-display {font-size:56px}
+:where(.pg-promoteur-immobilier) .m .stat {font-size:72px}
+:where(.pg-promoteur-immobilier) .m .t-h1 {font-size:38px;line-height:1;letter-spacing:-0.03em}
+:where(.pg-promoteur-immobilier) .m .t-h2 {font-size:32px;line-height:1.02;letter-spacing:-0.03em}
+:where(.pg-promoteur-immobilier) .m .t-h3 {font-size:24px}
+:where(.pg-promoteur-immobilier) .m .t-statement {font-size:26px}
+:where(.pg-promoteur-immobilier) .m .t-lead {font-size:16px}
+:where(.pg-promoteur-immobilier) .m .btn {width:100%}
+:where(.pg-promoteur-immobilier) .m .hide-m {display:none!important}
+:where(.pg-promoteur-immobilier) .m .only-d {display:none!important}
+:where(.pg-promoteur-immobilier) .m .only-m {display:block}
+:where(.pg-promoteur-immobilier) .m .film {margin:8px 8px 0;border-radius:10px}
+:where(.pg-promoteur-immobilier) .m .film .foot {grid-template-columns:minmax(0,1fr);padding:24px 16px 28px;row-gap:16px}
+:where(.pg-promoteur-immobilier) .m .film .foot>* {grid-column:auto!important}
+:where(.pg-promoteur-immobilier) .m .ph-h {height:auto!important;aspect-ratio:4/3}
+:where(.pg-promoteur-immobilier) .m .tl .lane {grid-template-columns:minmax(0,1fr)!important;row-gap:8px;padding:12px 0}
+:where(.pg-promoteur-immobilier) .m .tl .lane>* {grid-column:auto!important}
+:where(.pg-promoteur-immobilier) .m .hdr {height:64px;padding:0 12px 0 16px;gap:8px}
+:where(.pg-promoteur-immobilier) .m .acts {flex-direction:column;align-items:stretch!important}
+:where(.pg-promoteur-immobilier) .m .bx {height:auto!important}
+:where(.pg-promoteur-immobilier) .m .tl .axis {display:none!important}
+:where(.pg-promoteur-immobilier) .m .row5 {grid-template-columns:72px 1fr!important;row-gap:8px!important}
+:where(.pg-promoteur-immobilier) .m .row5>span:nth-child(3) {grid-column:1 / -1}
+:where(.pg-promoteur-immobilier) .m .row5>span:nth-child(4), :where(.pg-promoteur-immobilier) .m .row5>span:nth-child(5) {display:none}
+:where(.pg-promoteur-immobilier) .m .crumbs a, :where(.pg-promoteur-immobilier) .m .crumbs span {min-height:44px;display:inline-flex;align-items:center}
+:where(.pg-promoteur-immobilier) .m .hdr .logo {min-height:44px;display:inline-flex;align-items:center}
+:where(.pg-promoteur-immobilier) .m .hdr .call-a.sm, :where(.pg-promoteur-immobilier) .m .hdr button {height:44px!important}
+:where(.pg-promoteur-immobilier) .m .acts .call-a {justify-content:flex-start}
+:where(.pg-promoteur-immobilier) .m .film {height:auto!important}
+:where(.pg-promoteur-immobilier) .m .film .pic {height:300px;flex:none}
+:where(.pg-promoteur-immobilier) .acc .body {padding:0 66px 28px 66px}
+:where(.pg-promoteur-immobilier) .m .acc .body {padding:0 0 22px 0}
+.pg-pr:where(.pg-promoteur-immobilier) {--nuit:#002934;--nuit-2:#0F4352;--sun:#C9A24A;--sun-2:#E2C27A;--sun-ink:#7A6224;--brume:#F3F7F9;--mute:#4D5A5F}
+.pg-pr:where(.pg-promoteur-immobilier) .chips {display:flex;flex-wrap:wrap;gap:6px}
+.pg-pr:where(.pg-promoteur-immobilier) .chip {display:inline-flex;align-items:center;height:28px;padding:0 11px;border-radius:99px;background:var(--brume);color:var(--nuit);font:600 12.5px/1 Montserrat,Arial,sans-serif}
+.pg-pr:where(.pg-promoteur-immobilier) .btn-sun {background:var(--sun);color:var(--nuit)}
+.pg-pr:where(.pg-promoteur-immobilier) .btn-sun:hover {background:var(--sun-2)}
+.pg-pr:where(.pg-promoteur-immobilier) .call-a {border-color:var(--sun)}
+.pg-pr:where(.pg-promoteur-immobilier) .call-a .disk {background:var(--sun);color:var(--nuit)}
+.pg-pr:where(.pg-promoteur-immobilier) .call-a .k {color:#F7C9AE}
+.pg-pr:where(.pg-promoteur-immobilier) .call-a:hover {background:var(--sun);color:var(--nuit)}
+.pg-pr:where(.pg-promoteur-immobilier) .call-a:hover .disk {background:var(--nuit);color:var(--sun)}
+.pg-pr:where(.pg-promoteur-immobilier) .call-a:hover .k {color:rgba(0,41,52,.75)}
+.pg-pr:where(.pg-promoteur-immobilier) .explore {color:var(--nuit)}
+:where(.pg-promoteur-immobilier) .pr1 {position:relative;margin:16px 16px 0;border-radius:20px;overflow:hidden;background:var(--nuit);color:#FFF;min-height:760px}
+:where(.pg-promoteur-immobilier) .pr1>img {position:absolute;top:0;bottom:0;left:38%;width:62%;height:100%;object-fit:cover;object-position:center 60%}
+:where(.pg-promoteur-immobilier) .pr1::before {content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,var(--nuit) 0%,var(--nuit) 36%,rgba(0,41,52,.35) 48%,rgba(0,41,52,0) 62%,rgba(0,41,52,0) 100%)}
+:where(.pg-promoteur-immobilier) .pr1 .shell {position:relative;z-index:2;padding-top:56px;padding-bottom:56px;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:center;min-height:760px}
+:where(.pg-promoteur-immobilier) .pr1 .crumbs a, :where(.pg-promoteur-immobilier) .pr1 .crumbs span {color:#FFF}
+:where(.pg-promoteur-immobilier) .pr1 h1 {margin-top:28px;font:400 68px/1 Montserrat,Arial,sans-serif;letter-spacing:-0.035em}
+:where(.pg-promoteur-immobilier) .pr1 .lead {margin-top:24px;font:400 19px/1.55 Montserrat,Arial,sans-serif;color:#D5DAE3;max-width:520px}
+:where(.pg-promoteur-immobilier) .pr1 .facts {margin-top:40px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:600px;border-top:1px solid rgba(255,255,255,.22)}
+:where(.pg-promoteur-immobilier) .pr1 .facts>div {padding:18px 16px 0 0}
+:where(.pg-promoteur-immobilier) .pr1 .facts>div+div {padding-left:16px;border-left:1px solid rgba(255,255,255,.22)}
+:where(.pg-promoteur-immobilier) .pr1 .facts b {display:block;font:500 22px/1.15 Montserrat,Arial,sans-serif;color:var(--sun-2)}
+:where(.pg-promoteur-immobilier) .pr1 .facts span {display:block;margin-top:6px;font:500 14px/1.4 Montserrat,Arial,sans-serif;color:#C9D0DB}
+:where(.pg-promoteur-immobilier) .pr1 .acts {margin-top:36px;display:flex;gap:16px;flex-wrap:wrap}
+:where(.pg-promoteur-immobilier) .pr1 .card {background:#FFF;color:#1C1C1C;border-radius:20px;padding:30px 28px 26px;box-shadow:0 40px 90px -40px rgba(0,0,0,.6)}
+:where(.pg-promoteur-immobilier) .pr1 .card h2 {font:500 26px/1.15 Montserrat,Arial,sans-serif;color:var(--nuit);letter-spacing:-0.01em}
+:where(.pg-promoteur-immobilier) .pr1 .card .sub {margin-top:8px;font:400 15px/1.5 Montserrat,Arial,sans-serif;color:var(--mute)}
+:where(.pg-promoteur-immobilier) .pr1 .card .grid {margin-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+:where(.pg-promoteur-immobilier) .pr1 .opt {min-height:58px;font-size:14.5px}
+:where(.pg-promoteur-immobilier) .pr1 .opt.is-sel {border-color:var(--nuit);box-shadow:0 0 0 1px var(--nuit)}
+:where(.pg-promoteur-immobilier) .pr1 .opt.is-sel .dot {border-color:var(--nuit);background:radial-gradient(circle,var(--nuit) 0 5px,transparent 6px)}
+:where(.pg-promoteur-immobilier) .pr1 .card .btn {width:100%;margin-top:22px}
+:where(.pg-promoteur-immobilier) .prp {background:linear-gradient(180deg,#FFFFFF 0%,var(--brume) 100%)}
+:where(.pg-promoteur-immobilier) .prp h2, :where(.pg-promoteur-immobilier) .prq h2, :where(.pg-promoteur-immobilier) .prc h2 {font:400 52px/1.02 Montserrat,Arial,sans-serif;letter-spacing:-0.03em;color:var(--nuit)}
+:where(.pg-promoteur-immobilier) .prp .note {color:var(--mute)}
+:where(.pg-promoteur-immobilier) .prp .wrap2 {margin-top:48px;display:grid;grid-template-columns:5fr 7fr;gap:24px;align-items:stretch}
+:where(.pg-promoteur-immobilier) .prp .pic {border-radius:20px;overflow:hidden;min-height:560px;position:relative}
+:where(.pg-promoteur-immobilier) .prp .pic img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+:where(.pg-promoteur-immobilier) .prp .pic:hover img {transform:scale(1.03)}
+:where(.pg-promoteur-immobilier) .prp ol {background:#FFF;border-radius:20px;padding:10px;box-shadow:0 30px 70px -50px rgba(0,41,52,.5);list-style:none;margin:0}
+:where(.pg-promoteur-immobilier) .prp li {display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:16px;align-items:center;padding:18px 18px;border-radius:12px}
+:where(.pg-promoteur-immobilier) .prp li+li {border-top:1px solid #E6E9EF}
+:where(.pg-promoteur-immobilier) .prp li .n {font:300 34px/1 Montserrat,Arial,sans-serif;color:var(--sun-ink)}
+:where(.pg-promoteur-immobilier) .prp li h3 {font:500 21px/1.2 Montserrat,Arial,sans-serif;color:var(--nuit)}
+:where(.pg-promoteur-immobilier) .prp li p {margin-top:4px;font:400 14.5px/1.45 Montserrat,Arial,sans-serif;color:var(--mute)}
+:where(.pg-promoteur-immobilier) .prp li.hi {background:var(--nuit);border-top-color:transparent}
+:where(.pg-promoteur-immobilier) .prp li.hi+li {border-top-color:transparent}
+:where(.pg-promoteur-immobilier) .prp li.hi .n {color:var(--sun-2)}
+:where(.pg-promoteur-immobilier) .prp li.hi h3 {color:#FFF}
+:where(.pg-promoteur-immobilier) .prp li.hi p {color:#C9D0DB}
+:where(.pg-promoteur-immobilier) .prp li.hi .chip {background:var(--sun);color:var(--nuit)}
+:where(.pg-promoteur-immobilier) .prb {padding-top:96px!important;padding-bottom:96px!important}
+:where(.pg-promoteur-immobilier) .prb .band {border-radius:20px;padding:56px 56px;background:linear-gradient(100deg,#EFE2BF 0%,#F6EDD5 50%,#EADCB4 100%);color:var(--nuit);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:center}
+:where(.pg-promoteur-immobilier) .prb .band p.big {grid-column:1 / span 8;font:500 44px/1.08 Montserrat,Arial,sans-serif;letter-spacing:-0.025em}
+:where(.pg-promoteur-immobilier) .prb .band .side {grid-column:9 / span 4;display:flex;flex-direction:column;gap:16px;align-items:flex-start}
+:where(.pg-promoteur-immobilier) .prb .band .side p {font:500 16px/1.5 Montserrat,Arial,sans-serif;color:#2A2018}
+:where(.pg-promoteur-immobilier) .prb .explore .lbl, :where(.pg-promoteur-immobilier) .prb .explore .arr {background:rgba(255,255,255,.55)}
+:where(.pg-promoteur-immobilier) .prb .explore:hover .lbl, :where(.pg-promoteur-immobilier) .prb .explore:hover .arr {background:#FFF}
+:where(.pg-promoteur-immobilier) .prq .acc summary:hover .pm {background:var(--brume)}
+:where(.pg-promoteur-immobilier) .prc .stage {position:relative;margin-top:40px;border-radius:20px;overflow:hidden;min-height:600px}
+:where(.pg-promoteur-immobilier) .prc .stage>img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 55%}
+:where(.pg-promoteur-immobilier) .prc .stage::after {content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,41,52,.35),rgba(0,41,52,0) 60%)}
+:where(.pg-promoteur-immobilier) .prc .float {position:absolute;z-index:2;left:40px;bottom:40px;width:560px;background:#FFF;border-radius:20px;padding:32px 32px 28px;box-shadow:0 40px 90px -40px rgba(0,0,0,.55)}
+:where(.pg-promoteur-immobilier) .prc .float p.q {font:500 22px/1.4 Montserrat,Arial,sans-serif;color:var(--nuit)}
+:where(.pg-promoteur-immobilier) .prc .float .chips {margin-top:18px}
+:where(.pg-promoteur-immobilier) .prc .float p.n {margin-top:18px;font:400 14px/1.5 Montserrat,Arial,sans-serif;color:var(--mute)}
+:where(.pg-promoteur-immobilier) .pra {background:var(--nuit);color:#FFF}
+:where(.pg-promoteur-immobilier) .pra h2 {font:400 52px/1.02 Montserrat,Arial,sans-serif;letter-spacing:-0.03em}
+:where(.pg-promoteur-immobilier) .pra .lead {margin-top:18px;color:#C9D0DB;font:400 18px/1.55 Montserrat,Arial,sans-serif;max-width:520px}
+:where(.pg-promoteur-immobilier) .pra .grid {margin-top:44px;display:grid;grid-template-columns:7fr 5fr;gap:24px;align-items:stretch}
+:where(.pg-promoteur-immobilier) .pra form {background:#FFF;color:#1C1C1C;border-radius:20px;padding:32px;display:grid;grid-template-columns:1fr 1fr;gap:18px 18px}
+:where(.pg-promoteur-immobilier) .pra form .full {grid-column:1 / -1}
+:where(.pg-promoteur-immobilier) .pra .inp:focus {border-color:var(--nuit);box-shadow:0 0 0 1px var(--nuit);outline:none}
+:where(.pg-promoteur-immobilier) .pra form .row {display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+:where(.pg-promoteur-immobilier) .pra form .row p {font:400 14px/1.5 Montserrat,Arial,sans-serif;color:var(--mute)}
+:where(.pg-promoteur-immobilier) .pra .pic {position:relative;border-radius:20px;overflow:hidden;min-height:560px}
+:where(.pg-promoteur-immobilier) .pra .pic img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+:where(.pg-promoteur-immobilier) .pra .pic:hover img {transform:scale(1.03)}
+:where(.pg-promoteur-immobilier) .pra .pic .call-a {position:absolute;left:20px;bottom:20px;z-index:2}
+:where(.pg-promoteur-immobilier) .m .pr1 {margin:8px 8px 0;border-radius:12px;min-height:0}
+:where(.pg-promoteur-immobilier) .m .pr1>img {left:0;width:100%}
+:where(.pg-promoteur-immobilier) .m .pr1::before {background:linear-gradient(180deg,rgba(0,41,52,.55) 0%,rgba(0,41,52,.92) 45%,rgba(0,41,52,.97) 100%)}
+:where(.pg-promoteur-immobilier) .m .pr1 .shell {grid-template-columns:minmax(0,1fr);min-height:0;padding:28px 16px 20px;row-gap:28px}
+:where(.pg-promoteur-immobilier) .m .pr1 .shell>* {grid-column:auto!important}
+:where(.pg-promoteur-immobilier) .m .pr1 h1 {font-size:38px;margin-top:20px}
+:where(.pg-promoteur-immobilier) .m .pr1 .lead {font-size:16px}
+:where(.pg-promoteur-immobilier) .m .pr1 .facts {display:none}
+:where(.pg-promoteur-immobilier) .m .pr1 .facts b {font-size:16px}
+:where(.pg-promoteur-immobilier) .m .pr1 .facts span {font-size:12.5px}
+:where(.pg-promoteur-immobilier) .m .pr1 .acts {display:none}
+:where(.pg-promoteur-immobilier) .m .pr1 .card {padding:22px 16px}
+:where(.pg-promoteur-immobilier) .m .pr1 .card .grid {grid-template-columns:minmax(0,1fr)}
+:where(.pg-promoteur-immobilier) .m .prp h2, :where(.pg-promoteur-immobilier) .m .prq h2, :where(.pg-promoteur-immobilier) .m .prc h2, :where(.pg-promoteur-immobilier) .m .pra h2 {font-size:32px}
+:where(.pg-promoteur-immobilier) .m .prp .wrap2 {grid-template-columns:minmax(0,1fr);margin-top:28px}
+:where(.pg-promoteur-immobilier) .m .prp .pic {min-height:220px}
+:where(.pg-promoteur-immobilier) .m .prp li {grid-template-columns:40px minmax(0,1fr);padding:16px 12px}
+:where(.pg-promoteur-immobilier) .m .prp li .chips {grid-column:2}
+:where(.pg-promoteur-immobilier) .m .prp li .n {font-size:26px}
+:where(.pg-promoteur-immobilier) .m .prb {padding-top:48px!important;padding-bottom:48px!important}
+:where(.pg-promoteur-immobilier) .m .prb .band {grid-template-columns:minmax(0,1fr);padding:32px 20px;row-gap:20px}
+:where(.pg-promoteur-immobilier) .m .prb .band>* {grid-column:auto!important}
+:where(.pg-promoteur-immobilier) .m .prb .band p.big {font-size:28px}
+:where(.pg-promoteur-immobilier) .m .prc .stage {min-height:0;display:flex;flex-direction:column;background:var(--brume)}
+:where(.pg-promoteur-immobilier) .m .prc .stage>img {position:relative;height:240px}
+:where(.pg-promoteur-immobilier) .m .prc .stage::after {display:none}
+:where(.pg-promoteur-immobilier) .m .prc .float {position:relative;left:auto;bottom:auto;width:auto;margin:-40px 12px 12px;padding:22px 18px}
+:where(.pg-promoteur-immobilier) .m .prc .float p.q {font-size:18px}
+:where(.pg-promoteur-immobilier) .m .pra .grid {grid-template-columns:minmax(0,1fr)}
+:where(.pg-promoteur-immobilier) .m .pra form {grid-template-columns:minmax(0,1fr);padding:20px 16px}
+:where(.pg-promoteur-immobilier) .m .pra .pic {min-height:260px;order:-1}
+:where(.pg-promoteur-immobilier) .m .pra .pic img {object-position:35% center}
+:where(.pg-promoteur-immobilier) .m .prq .shell.cols>* {grid-column:1 / -1!important}
+:where(.pg-promoteur-immobilier) .sr-only {position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.e:where(.pg-promoteur-immobilier) ::selection {background:#C9A24A;color:#1C1C1C}
+.pg-pr:where(.pg-promoteur-immobilier) .btn-sun {background:#002934;color:#FFF}
+.pg-pr:where(.pg-promoteur-immobilier) .btn-sun:hover {background:#0F4352}
+.pg-pr:where(.pg-promoteur-immobilier) .call-a .disk {color:#000}
+.pg-pr:where(.pg-promoteur-immobilier) .call-a:hover {color:#000}
+.pg-pr:where(.pg-promoteur-immobilier) .call-a:hover .disk {background:#000;color:#C9A24A}
+@media (min-width:768px) and (max-width:1023px) {
+  .e:where(.pg-promoteur-immobilier) .cols {grid-template-columns:minmax(0,1fr)!important;row-gap:24px}
+  .e:where(.pg-promoteur-immobilier) .cols>* {grid-column:auto!important;grid-row:auto!important}
+  .e:where(.pg-promoteur-immobilier) .film .foot {grid-template-columns:minmax(0,1fr);row-gap:16px}
+  .e:where(.pg-promoteur-immobilier) .film .foot>* {grid-column:auto!important}
+  .e:where(.pg-promoteur-immobilier) .ph-h {height:auto!important}
+  .e:where(.pg-promoteur-immobilier) .bx {height:auto!important}
+  .e:where(.pg-promoteur-immobilier) .crumbs a, .e:where(.pg-promoteur-immobilier) .crumbs span {min-height:44px;align-items:center}
+  .e:where(.pg-promoteur-immobilier) .hdr .logo {min-height:44px;align-items:center}
+  .e:where(.pg-promoteur-immobilier) .film {height:auto!important}
+  .e:where(.pg-promoteur-immobilier) .pr1 {min-height:0}
+  .e:where(.pg-promoteur-immobilier) .pr1>img {left:0;width:100%}
+  .e:where(.pg-promoteur-immobilier) .pr1 .shell {grid-template-columns:minmax(0,1fr);min-height:0;row-gap:28px}
+  .e:where(.pg-promoteur-immobilier) .pr1 .shell>* {grid-column:auto!important}
+  .e:where(.pg-promoteur-immobilier) .pr1 .card .grid {grid-template-columns:minmax(0,1fr)}
+  .e:where(.pg-promoteur-immobilier) .prp .wrap2 {grid-template-columns:minmax(0,1fr)}
+  .e:where(.pg-promoteur-immobilier) .prp .pic {min-height:220px}
+  .e:where(.pg-promoteur-immobilier) .prp li {grid-template-columns:40px minmax(0,1fr)}
+  .e:where(.pg-promoteur-immobilier) .prp li .chips {grid-column:2}
+  .e:where(.pg-promoteur-immobilier) .prb .band {grid-template-columns:minmax(0,1fr);row-gap:20px}
+  .e:where(.pg-promoteur-immobilier) .prb .band>* {grid-column:auto!important}
+  .e:where(.pg-promoteur-immobilier) .prc .stage {min-height:0;flex-direction:column}
+  .e:where(.pg-promoteur-immobilier) .prc .stage>img {position:relative}
+  .e:where(.pg-promoteur-immobilier) .prc .float {position:relative;left:auto;bottom:auto;width:auto}
+  .e:where(.pg-promoteur-immobilier) .pra .grid {grid-template-columns:minmax(0,1fr)}
+  .e:where(.pg-promoteur-immobilier) .pra form {grid-template-columns:minmax(0,1fr)}
+  .e:where(.pg-promoteur-immobilier) .pra .pic {min-height:260px}
+  .e:where(.pg-promoteur-immobilier) .prq .shell.cols>* {grid-column:1 / -1!important}
+}
+@media (min-width:768px) and (max-width:1023px) {
+  .e:where(.pg-promoteur-immobilier) .pr1 .shell {grid-template-columns:minmax(0,1fr)!important;min-height:0!important;row-gap:40px}
+  .e:where(.pg-promoteur-immobilier) .pr1 .shell>* {grid-column:auto!important}
+  .e:where(.pg-promoteur-immobilier) .prp .wrap2 {grid-template-columns:minmax(0,1fr)!important;row-gap:32px}
+  .e:where(.pg-promoteur-immobilier) .prb .band {grid-template-columns:minmax(0,1fr)!important;row-gap:20px}
+  .e:where(.pg-promoteur-immobilier) .prb .band>* {grid-column:auto!important}
+  .e:where(.pg-promoteur-immobilier) .pra .grid {grid-template-columns:minmax(0,1fr)!important;row-gap:32px}
+  .e:where(.pg-promoteur-immobilier) .pra .grid>* {grid-column:auto!important}
+}
+@media (max-width:767px) {
+  .e:where(.pg-promoteur-immobilier) .shell {padding:0 16px}
+  .e:where(.pg-promoteur-immobilier) .sec {padding:56px 0}
+  .e:where(.pg-promoteur-immobilier) .sec-s {padding:44px 0}
+  .e:where(.pg-promoteur-immobilier) .cols {grid-template-columns:minmax(0,1fr)!important;row-gap:24px}
+  .e:where(.pg-promoteur-immobilier) .cols>* {grid-column:auto!important;grid-row:auto!important}
+  .e:where(.pg-promoteur-immobilier) .t-display {font-size:56px}
+  .e:where(.pg-promoteur-immobilier) .stat {font-size:72px}
+  .e:where(.pg-promoteur-immobilier) .t-h1 {font-size:38px;line-height:1;letter-spacing:-0.03em}
+  .e:where(.pg-promoteur-immobilier) .t-h2 {font-size:32px;line-height:1.02;letter-spacing:-0.03em}
+  .e:where(.pg-promoteur-immobilier) .t-h3 {font-size:24px}
+  .e:where(.pg-promoteur-immobilier) .t-statement {font-size:26px}
+  .e:where(.pg-promoteur-immobilier) .t-lead {font-size:16px}
+  .e:where(.pg-promoteur-immobilier) .btn {width:100%}
+  .e:where(.pg-promoteur-immobilier) .hide-m {display:none!important}
+  .e:where(.pg-promoteur-immobilier) .only-d {display:none!important}
+  .e:where(.pg-promoteur-immobilier) .only-m {display:block}
+  .e:where(.pg-promoteur-immobilier) .film {margin:8px 8px 0;border-radius:10px}
+  .e:where(.pg-promoteur-immobilier) .film .foot {grid-template-columns:minmax(0,1fr);padding:24px 16px 28px;row-gap:16px}
+  .e:where(.pg-promoteur-immobilier) .film .foot>* {grid-column:auto!important}
+  .e:where(.pg-promoteur-immobilier) .ph-h {height:auto!important;aspect-ratio:4/3}
+  .e:where(.pg-promoteur-immobilier) .tl .lane {grid-template-columns:minmax(0,1fr)!important;row-gap:8px;padding:12px 0}
+  .e:where(.pg-promoteur-immobilier) .tl .lane>* {grid-column:auto!important}
+  .e:where(.pg-promoteur-immobilier) .hdr {height:64px;padding:0 12px 0 16px;gap:8px}
+  .e:where(.pg-promoteur-immobilier) .acts {flex-direction:column;align-items:stretch!important}
+  .e:where(.pg-promoteur-immobilier) .bx {height:auto!important}
+  .e:where(.pg-promoteur-immobilier) .tl .axis {display:none!important}
+  .e:where(.pg-promoteur-immobilier) .row5 {grid-template-columns:72px 1fr!important;row-gap:8px!important}
+  .e:where(.pg-promoteur-immobilier) .row5>span:nth-child(3) {grid-column:1 / -1}
+  .e:where(.pg-promoteur-immobilier) .row5>span:nth-child(4), .e:where(.pg-promoteur-immobilier) .row5>span:nth-child(5) {display:none}
+  .e:where(.pg-promoteur-immobilier) .crumbs a, .e:where(.pg-promoteur-immobilier) .crumbs span {min-height:44px;display:inline-flex;align-items:center}
+  .e:where(.pg-promoteur-immobilier) .hdr .logo {min-height:44px;display:inline-flex;align-items:center}
+  .e:where(.pg-promoteur-immobilier) .hdr .call-a.sm, .e:where(.pg-promoteur-immobilier) .hdr button {height:44px!important}
+  .e:where(.pg-promoteur-immobilier) .acts .call-a {justify-content:flex-start}
+  .e:where(.pg-promoteur-immobilier) .film {height:auto!important}
+  .e:where(.pg-promoteur-immobilier) .film .pic {height:300px;flex:none}
+  .e:where(.pg-promoteur-immobilier) .acc .body {padding:0 0 22px 0}
+  .e:where(.pg-promoteur-immobilier) .pr1 {margin:8px 8px 0;border-radius:12px;min-height:0}
+  .e:where(.pg-promoteur-immobilier) .pr1>img {left:0;width:100%}
+  .e:where(.pg-promoteur-immobilier) .pr1::before {background:linear-gradient(180deg,rgba(0,41,52,.55) 0%,rgba(0,41,52,.92) 45%,rgba(0,41,52,.97) 100%)}
+  .e:where(.pg-promoteur-immobilier) .pr1 .shell {grid-template-columns:minmax(0,1fr);min-height:0;padding:28px 16px 20px;row-gap:28px}
+  .e:where(.pg-promoteur-immobilier) .pr1 .shell>* {grid-column:auto!important}
+  .e:where(.pg-promoteur-immobilier) .pr1 h1 {font-size:38px;margin-top:20px}
+  .e:where(.pg-promoteur-immobilier) .pr1 .lead {font-size:16px}
+  .e:where(.pg-promoteur-immobilier) .pr1 .facts {display:none}
+  .e:where(.pg-promoteur-immobilier) .pr1 .facts b {font-size:16px}
+  .e:where(.pg-promoteur-immobilier) .pr1 .facts span {font-size:12.5px}
+  .e:where(.pg-promoteur-immobilier) .pr1 .acts {display:none}
+  .e:where(.pg-promoteur-immobilier) .pr1 .card {padding:22px 16px}
+  .e:where(.pg-promoteur-immobilier) .pr1 .card .grid {grid-template-columns:minmax(0,1fr)}
+  .e:where(.pg-promoteur-immobilier) .prp h2, .e:where(.pg-promoteur-immobilier) .prq h2, .e:where(.pg-promoteur-immobilier) .prc h2, .e:where(.pg-promoteur-immobilier) .pra h2 {font-size:32px}
+  .e:where(.pg-promoteur-immobilier) .prp .wrap2 {grid-template-columns:minmax(0,1fr);margin-top:28px}
+  .e:where(.pg-promoteur-immobilier) .prp .pic {min-height:220px}
+  .e:where(.pg-promoteur-immobilier) .prp li {grid-template-columns:40px minmax(0,1fr);padding:16px 12px}
+  .e:where(.pg-promoteur-immobilier) .prp li .chips {grid-column:2}
+  .e:where(.pg-promoteur-immobilier) .prp li .n {font-size:26px}
+  .e:where(.pg-promoteur-immobilier) .prb {padding-top:48px!important;padding-bottom:48px!important}
+  .e:where(.pg-promoteur-immobilier) .prb .band {grid-template-columns:minmax(0,1fr);padding:32px 20px;row-gap:20px}
+  .e:where(.pg-promoteur-immobilier) .prb .band>* {grid-column:auto!important}
+  .e:where(.pg-promoteur-immobilier) .prb .band p.big {font-size:28px}
+  .e:where(.pg-promoteur-immobilier) .prc .stage {min-height:0;display:flex;flex-direction:column;background:var(--brume)}
+  .e:where(.pg-promoteur-immobilier) .prc .stage>img {position:relative;height:240px}
+  .e:where(.pg-promoteur-immobilier) .prc .stage::after {display:none}
+  .e:where(.pg-promoteur-immobilier) .prc .float {position:relative;left:auto;bottom:auto;width:auto;margin:-40px 12px 12px;padding:22px 18px}
+  .e:where(.pg-promoteur-immobilier) .prc .float p.q {font-size:18px}
+  .e:where(.pg-promoteur-immobilier) .pra .grid {grid-template-columns:minmax(0,1fr)}
+  .e:where(.pg-promoteur-immobilier) .pra form {grid-template-columns:minmax(0,1fr);padding:20px 16px}
+  .e:where(.pg-promoteur-immobilier) .pra .pic {min-height:260px;order:-1}
+  .e:where(.pg-promoteur-immobilier) .pra .pic img {object-position:35% center}
+  .e:where(.pg-promoteur-immobilier) .prq .shell.cols>* {grid-column:1 / -1!important}
+}
+@media (min-width:768px) and (max-width:1023px) {
+  .e:where(.pg-promoteur-immobilier) .pr1::before {background:linear-gradient(180deg,rgba(0,41,52,.6) 0%,rgba(0,41,52,.92) 45%,rgba(0,41,52,.97) 100%)}
+  .e:where(.pg-promoteur-immobilier) .pr1 .card .grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (min-width:1024px) and (max-width:1180px) {
+  .e:where(.pg-promoteur-immobilier) .pr1 .shell>.card {grid-column:8 / span 5!important}
+  .e:where(.pg-promoteur-immobilier) .pr1 .card {padding:28px 24px 24px}
+  .e:where(.pg-promoteur-immobilier) .pr1 .opt {padding:8px 12px;gap:10px}
+  .e:where(.pg-promoteur-immobilier) .pr1 .facts b {font-size:18px}
+}
+@media (max-width:767px) {
+  .e:where(.pg-promoteur-immobilier) .pra form .btn {width:100%}
+  .e:where(.pg-promoteur-immobilier) .pra .pic .call-a {left:16px;right:16px;bottom:16px;width:auto}
+}
+@media (min-width:768px) and (max-width:1023px) {
+  .e:where(.pg-promoteur-immobilier) .prc .stage {display:flex;background:var(--brume)}
+  .e:where(.pg-promoteur-immobilier) .prc .stage>img {height:420px}
+  .e:where(.pg-promoteur-immobilier) .prc .stage::after {display:none}
+  .e:where(.pg-promoteur-immobilier) .prc .float {margin:-56px 24px 24px}
+}

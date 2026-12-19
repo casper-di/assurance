@@ -1,12 +1,15 @@
-'use client';
-/** Dernier filet : erreur dans la mise en page elle-même (sans dépendances, styles en ligne). */
+"use client";
+
+/** Dernier recours si le gabarit lui-même échoue. */
 export default function GlobalError({ reset }: { error: Error; reset: () => void }) {
   return (
     <html lang="fr">
-      <body style={{ fontFamily: 'Arial, sans-serif', padding: 48 }}>
-        <h1>Le site est momentanément indisponible.</h1>
+      <body style={{ fontFamily: "Arial, sans-serif", padding: "48px" }}>
+        <h1>La page n’a pas pu s’afficher.</h1>
         <p>Réessayez dans un instant.</p>
-        <button onClick={reset} style={{ marginTop: 16, padding: '12px 20px' }}>Réessayer</button>
+        <button type="button" onClick={reset}>
+          Réessayer
+        </button>
       </body>
     </html>
   );

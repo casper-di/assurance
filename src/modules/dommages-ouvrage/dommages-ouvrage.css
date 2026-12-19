@@ -1,0 +1,364 @@
+/* Styles propres à la page, limités à .pg-dommages-ouvrage. */
+:where(.pg-dommages-ouvrage) .explore {display:inline-flex;align-items:center;min-height:44px;gap:6px;text-decoration:none;color:#002934;font:600 13.5px/1.5 Montserrat,Arial,sans-serif}
+:where(.pg-dommages-ouvrage) .sec {padding:112px 0}
+:where(.pg-dommages-ouvrage) .sec-s {padding:80px 0}
+:where(.pg-dommages-ouvrage) .cols {display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;row-gap:32px}
+:where(.pg-dommages-ouvrage) .hdr {position:relative;z-index:3;height:80px;display:flex;align-items:center;gap:40px;padding:0 24px;background:#FFF;border-bottom:1px solid #E5E4E4}
+:where(.pg-dommages-ouvrage) .hdr .logo {font:600 20px/1 Montserrat,Arial,sans-serif;letter-spacing:.02em;text-decoration:none;color:#000;flex:0 0 auto}
+:where(.pg-dommages-ouvrage) .crumbs {display:flex;gap:10px;font:500 13px/1.3 Montserrat,Arial,sans-serif;color:#666}
+:where(.pg-dommages-ouvrage) .crumbs a {color:#666;text-decoration:none}
+:where(.pg-dommages-ouvrage) .crumbs a:hover {color:#000;text-decoration:underline}
+:where(.pg-dommages-ouvrage) .film {position:relative;margin:16px 16px 0;border-radius:12px;overflow:hidden;background:#080C0E;color:#FFF;display:flex;flex-direction:column}
+:where(.pg-dommages-ouvrage) .film .pic {position:relative;flex:1 1 auto;min-height:0;overflow:hidden}
+:where(.pg-dommages-ouvrage) .film .pic img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+:where(.pg-dommages-ouvrage) .film:hover .pic img {transform:scale(1.02)}
+:where(.pg-dommages-ouvrage) .film .foot {padding:40px 32px 40px;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:end}
+:where(.pg-dommages-ouvrage) .zoom img {transition:transform .6s}
+:where(.pg-dommages-ouvrage) .zoom:hover img {transform:scale(1.025)}
+:where(.pg-dommages-ouvrage) .ruled>li, :where(.pg-dommages-ouvrage) .ruled>div {border-top:1px solid #BFBFBF;padding:20px 0}
+:where(.pg-dommages-ouvrage) .ruled>li:last-child, :where(.pg-dommages-ouvrage) .ruled>div:last-child {border-bottom:1px solid #BFBFBF}
+:where(.pg-dommages-ouvrage) .on-dark .ruled>li, :where(.pg-dommages-ouvrage) .on-dark .ruled>div {border-color:rgba(255,255,255,.22)}
+:where(.pg-dommages-ouvrage) .ico {display:inline-flex;width:28px;height:28px;border-radius:50%;align-items:center;justify-content:center;flex:0 0 auto}
+:where(.pg-dommages-ouvrage) .ico.yes {background:#002934;color:#FFF}
+:where(.pg-dommages-ouvrage) .ico.no {border:1px solid #BFBFBF;color:#666}
+:where(.pg-dommages-ouvrage) .box {width:22px;height:22px;border:1.5px solid #002934;border-radius:4px;flex:0 0 auto;margin-top:1px}
+:where(.pg-dommages-ouvrage) .tl {position:relative}
+:where(.pg-dommages-ouvrage) .tl .axis {display:grid;font:500 13px/1.3 Montserrat,Arial,sans-serif;color:#666}
+:where(.pg-dommages-ouvrage) .tl .t-cap {font-size:14px;color:#333}
+:where(.pg-dommages-ouvrage) .tl .lane {display:grid;align-items:center;column-gap:0;min-height:56px;border-top:1px solid #E5E4E4}
+:where(.pg-dommages-ouvrage) .tl .bar {height:28px;border-radius:4px}
+:where(.pg-dommages-ouvrage) .inv {background:#1C1C1C;color:#FFF}
+:where(.pg-dommages-ouvrage) .sky {background:#DBE8EF}
+:where(.pg-dommages-ouvrage) .stat {font-weight:300;font-size:120px;line-height:.9;letter-spacing:-0.04em}
+:where(.pg-dommages-ouvrage) .pill-step {display:inline-flex;align-items:center;height:28px;padding:0 12px;border-radius:80px;font:600 12.5px/1 Montserrat,Arial,sans-serif}
+:where(.pg-dommages-ouvrage) .cardlink {display:block;text-decoration:none;color:inherit;transition:transform .2s}
+:where(.pg-dommages-ouvrage) .cardlink:hover {transform:translateY(-2px)}
+:where(.pg-dommages-ouvrage) .ulink {color:#002934;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+:where(.pg-dommages-ouvrage) .opt {display:flex;align-items:center;gap:14px;min-height:64px;padding:0 20px;border:1px solid #BFBFBF;border-radius:8px;font:500 15px/1.3 Montserrat,Arial,sans-serif;cursor:pointer;background:#FFF}
+:where(.pg-dommages-ouvrage) .opt.is-sel {border-color:#002934;box-shadow:0 0 0 1px #002934}
+:where(.pg-dommages-ouvrage) .opt .dot {width:20px;height:20px;border-radius:50%;border:1.5px solid #666;flex:0 0 auto}
+:where(.pg-dommages-ouvrage) .opt.is-sel .dot {border-color:#002934;background:radial-gradient(circle,#002934 0 5px,transparent 6px)}
+:where(.pg-dommages-ouvrage) .prog {display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+:where(.pg-dommages-ouvrage) .prog i {display:block;height:4px;border-radius:4px;background:#E5E4E4}
+:where(.pg-dommages-ouvrage) .prog i.on {background:#002934}
+:where(.pg-dommages-ouvrage) .state {font:600 12px/1 Montserrat,Arial,sans-serif;color:#666;border:1px dashed #BFBFBF;border-radius:80px;padding:8px 12px;display:inline-block}
+:where(.pg-dommages-ouvrage) .map {position:relative;border-radius:8px;overflow:hidden;background:#E9EEF0}
+:where(.pg-dommages-ouvrage) .toc a {display:flex;align-items:center;min-height:44px;text-decoration:none;color:#000;border-top:1px solid #E5E4E4;font-size:15px}
+:where(.pg-dommages-ouvrage) .toc a.is-active {font-weight:600;color:#002934}
+:where(.pg-dommages-ouvrage) .m .shell {padding:0 16px}
+:where(.pg-dommages-ouvrage) .m .sec {padding:56px 0}
+:where(.pg-dommages-ouvrage) .m .sec-s {padding:44px 0}
+:where(.pg-dommages-ouvrage) .m .cols {grid-template-columns:minmax(0,1fr)!important;row-gap:24px}
+:where(.pg-dommages-ouvrage) .m .cols>* {grid-column:auto!important;grid-row:auto!important}
+:where(.pg-dommages-ouvrage) .m .t-display {font-size:56px}
+:where(.pg-dommages-ouvrage) .m .stat {font-size:72px}
+:where(.pg-dommages-ouvrage) .m .t-h1 {font-size:38px;line-height:1;letter-spacing:-0.03em}
+:where(.pg-dommages-ouvrage) .m .t-h2 {font-size:32px;line-height:1.02;letter-spacing:-0.03em}
+:where(.pg-dommages-ouvrage) .m .t-h3 {font-size:24px}
+:where(.pg-dommages-ouvrage) .m .t-statement {font-size:26px}
+:where(.pg-dommages-ouvrage) .m .t-lead {font-size:16px}
+:where(.pg-dommages-ouvrage) .m .btn {width:100%}
+:where(.pg-dommages-ouvrage) .m .hide-m {display:none!important}
+:where(.pg-dommages-ouvrage) .m .only-d {display:none!important}
+:where(.pg-dommages-ouvrage) .m .only-m {display:block}
+:where(.pg-dommages-ouvrage) .m .film {margin:8px 8px 0;border-radius:10px}
+:where(.pg-dommages-ouvrage) .m .film .foot {grid-template-columns:minmax(0,1fr);padding:24px 16px 28px;row-gap:16px}
+:where(.pg-dommages-ouvrage) .m .film .foot>* {grid-column:auto!important}
+:where(.pg-dommages-ouvrage) .m .ph-h {height:auto!important;aspect-ratio:4/3}
+:where(.pg-dommages-ouvrage) .m .tl .lane {grid-template-columns:minmax(0,1fr)!important;row-gap:8px;padding:12px 0}
+:where(.pg-dommages-ouvrage) .m .tl .lane>* {grid-column:auto!important}
+:where(.pg-dommages-ouvrage) .m .hdr {height:64px;padding:0 12px 0 16px;gap:8px}
+:where(.pg-dommages-ouvrage) .m .acts {flex-direction:column;align-items:stretch!important}
+:where(.pg-dommages-ouvrage) .m .bx {height:auto!important}
+:where(.pg-dommages-ouvrage) .m .tl .axis {display:none!important}
+:where(.pg-dommages-ouvrage) .m .row5 {grid-template-columns:72px 1fr!important;row-gap:8px!important}
+:where(.pg-dommages-ouvrage) .m .row5>span:nth-child(3) {grid-column:1 / -1}
+:where(.pg-dommages-ouvrage) .m .row5>span:nth-child(4), :where(.pg-dommages-ouvrage) .m .row5>span:nth-child(5) {display:none}
+:where(.pg-dommages-ouvrage) .m .crumbs a, :where(.pg-dommages-ouvrage) .m .crumbs span {min-height:44px;display:inline-flex;align-items:center}
+:where(.pg-dommages-ouvrage) .m .hdr .logo {min-height:44px;display:inline-flex;align-items:center}
+:where(.pg-dommages-ouvrage) .m .hdr .call-a.sm, :where(.pg-dommages-ouvrage) .m .hdr button {height:44px!important}
+:where(.pg-dommages-ouvrage) .m .acts .call-a {justify-content:flex-start}
+:where(.pg-dommages-ouvrage) .m .film {height:auto!important}
+:where(.pg-dommages-ouvrage) .m .film .pic {height:300px;flex:none}
+:where(.pg-dommages-ouvrage) .acc .body {padding:0 66px 28px 66px}
+:where(.pg-dommages-ouvrage) .m .acc .body {padding:0 0 22px 0}
+:where(.pg-dommages-ouvrage) .cov {width:100%;border-collapse:collapse}
+:where(.pg-dommages-ouvrage) .cov th {font:500 13px/1.3 Montserrat,Arial,sans-serif;color:#666;text-align:left;padding:0 0 14px;border-bottom:1px solid #000}
+:where(.pg-dommages-ouvrage) .cov td {padding:22px 24px 22px 0;border-bottom:1px solid #D9D9D9;vertical-align:top;font-size:16px;line-height:1.45}
+:where(.pg-dommages-ouvrage) .cov td.sit {font:500 19px/1.25 Montserrat,Arial,sans-serif;letter-spacing:-0.01em;width:26%}
+:where(.pg-dommages-ouvrage) .cov td.ex {color:#333;width:40%}
+:where(.pg-dommages-ouvrage) .stt {display:inline-flex;align-items:center;gap:8px;height:30px;padding:0 12px;border-radius:80px;font:600 12.5px/1 Montserrat,Arial,sans-serif;white-space:nowrap}
+:where(.pg-dommages-ouvrage) .stt.in {background:#002934;color:#FFF}
+:where(.pg-dommages-ouvrage) .stt.out {border:1px solid #8C8C8C;color:#333}
+:where(.pg-dommages-ouvrage) .alt {display:block;margin-top:8px;font-size:14px;color:#555}
+:where(.pg-dommages-ouvrage) .ruler {position:relative}
+:where(.pg-dommages-ouvrage) .ruler .row {display:grid;grid-template-columns:240px 140px repeat(10,minmax(0,1fr));align-items:center;min-height:64px;border-top:1px solid rgba(255,255,255,.16)}
+:where(.pg-dommages-ouvrage) .ruler .nm {font:500 15px/1.3 Montserrat,Arial,sans-serif}
+:where(.pg-dommages-ouvrage) .ruler .nm small {display:block;font-size:13px;color:#9FB3BA;font-weight:400;margin-top:3px}
+:where(.pg-dommages-ouvrage) .ruler .b {height:14px;border-radius:3px}
+:where(.pg-dommages-ouvrage) .ruler .ax {display:grid;grid-template-columns:240px 140px repeat(10,minmax(0,1fr));font:500 13px/1 Montserrat,Arial,sans-serif;color:#9FB3BA;padding-bottom:14px}
+:where(.pg-dommages-ouvrage) .ruler .ax span {border-left:1px solid rgba(255,255,255,.25);padding-left:8px;height:28px;display:flex;align-items:flex-end}
+:where(.pg-dommages-ouvrage) .big10 {font-weight:300;font-size:240px;line-height:.8;letter-spacing:-0.05em}
+:where(.pg-dommages-ouvrage) .sheet {background:#FFF;border:1px solid #CFD9DE;border-radius:12px;box-shadow:0 18px 40px -22px rgba(0,41,52,.35);overflow:hidden}
+:where(.pg-dommages-ouvrage) .sheet .sh-h {display:flex;justify-content:space-between;align-items:center;padding:22px 32px;border-bottom:1px solid #E5E4E4;background:#F7F9FA}
+:where(.pg-dommages-ouvrage) .sheet .sh-b {padding:8px 32px 28px}
+:where(.pg-dommages-ouvrage) .sheet .grp {font:600 13px/1.2 Montserrat,Arial,sans-serif;color:#002934;margin-top:24px}
+:where(.pg-dommages-ouvrage) .sheet li {display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-bottom:1px solid #EEE}
+:where(.pg-dommages-ouvrage) .miles {position:relative;padding:150px 0 150px}
+:where(.pg-dommages-ouvrage) .miles .line {position:absolute;left:0;right:0;top:50%;height:2px;background:#000}
+:where(.pg-dommages-ouvrage) .miles .mk {position:absolute;top:50%;width:14px;height:14px;margin:-7px 0 0 -7px;transform:rotate(45deg);background:#FFF;border:2px solid #000}
+:where(.pg-dommages-ouvrage) .miles .mk.g {background:#C9A24A;border-color:#C9A24A}
+:where(.pg-dommages-ouvrage) .miles .mk.o {background:#002934;border-color:#002934}
+:where(.pg-dommages-ouvrage) .miles .lb {position:absolute;width:170px;margin-left:-12px;font-size:14px;line-height:1.35}
+:where(.pg-dommages-ouvrage) .miles .lb b {display:block;font:600 15px/1.25 Montserrat,Arial,sans-serif;margin-bottom:4px}
+:where(.pg-dommages-ouvrage) .miles .lb.up {bottom:calc(50% + 26px)}
+:where(.pg-dommages-ouvrage) .miles .lb.dn {top:calc(50% + 26px)}
+:where(.pg-dommages-ouvrage) .miles .band {position:absolute;height:10px;border-radius:3px}
+:where(.pg-dommages-ouvrage) .m .big10 {font-size:120px}
+:where(.pg-dommages-ouvrage) .m .cov thead {display:none}
+:where(.pg-dommages-ouvrage) .m .cov, :where(.pg-dommages-ouvrage) .m .cov tbody, :where(.pg-dommages-ouvrage) .m .cov tr, :where(.pg-dommages-ouvrage) .m .cov td {display:block;width:100%!important}
+:where(.pg-dommages-ouvrage) .m .cov tr {padding:18px 0;border-bottom:1px solid #D9D9D9}
+:where(.pg-dommages-ouvrage) .m .cov td {border:0;padding:4px 0}
+:where(.pg-dommages-ouvrage) .m .ruler .row, :where(.pg-dommages-ouvrage) .m .ruler .ax {grid-template-columns:110px 40px repeat(10,minmax(0,1fr))}
+:where(.pg-dommages-ouvrage) .m .ruler .ax span {font-size:10px;padding-left:2px}
+:where(.pg-dommages-ouvrage) .m .ruler .ax span.hm {color:transparent}
+:where(.pg-dommages-ouvrage) .m .ruler .nm {font-size:13px}
+:where(.pg-dommages-ouvrage) .m .ruler .nm small {display:none}
+:where(.pg-dommages-ouvrage) .m .sheet .sh-h, :where(.pg-dommages-ouvrage) .m .sheet .sh-b {padding-left:18px;padding-right:18px}
+:where(.pg-dommages-ouvrage) .m .sheet .two {grid-template-columns:1fr!important}
+:where(.pg-dommages-ouvrage) .m .tri>div {grid-column:auto!important}
+:where(.pg-dommages-ouvrage) .mv {display:none}
+:where(.pg-dommages-ouvrage) .m .mv {display:block}
+:where(.pg-dommages-ouvrage) .m .miles {display:none}
+:where(.pg-dommages-ouvrage) .step h3 {text-decoration:underline;text-decoration-color:transparent;text-decoration-thickness:1.5px;text-underline-offset:8px;transition:color .25s,text-decoration-color .25s}
+:where(.pg-dommages-ouvrage) .step:hover h3 {color:#002934;text-decoration-color:#C9A24A}
+:where(.pg-dommages-ouvrage) .step:hover .zoom img {transform:scale(1.025)}
+:where(.pg-dommages-ouvrage) .ac {font-family:Lora,Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-0.01em}
+:where(.pg-dommages-ouvrage) .ac.g {color:#A9822F}
+:where(.pg-dommages-ouvrage) .faq5 {background:linear-gradient(180deg,#FFFFFF 0%,#F7F1E4 100%);padding:72px 0!important}
+:where(.pg-dommages-ouvrage) .faq5 .fcard {align-self:start;background:#FFF;border-radius:20px;padding:12px 32px;box-shadow:0 40px 80px -40px rgba(0,41,52,.3)}
+:where(.pg-dommages-ouvrage) .faq5 .fcard .acc:last-child {border-bottom:0}
+:where(.pg-dommages-ouvrage) .faq5 .faq-ph {margin-top:32px;border-radius:20px;overflow:hidden}
+:where(.pg-dommages-ouvrage) .faq5 .faq-ph img {display:block;width:100%;height:200px;object-fit:cover;transition:transform .6s}
+:where(.pg-dommages-ouvrage) .faq5 .faq-ph:hover img {transform:scale(1.025)}
+:where(.pg-dommages-ouvrage) .m .faq5 {padding:56px 0!important}
+:where(.pg-dommages-ouvrage) .m .faq5 .fcard {padding:4px 16px}
+:where(.pg-dommages-ouvrage) .m .faq5 .faq-ph {display:none}
+.e:where(.pg-dommages-ouvrage) ::selection {background:#C9A24A;color:#1C1C1C}
+:where(.pg-dommages-ouvrage) {--ocean:#002934;--ocean-2:#0F4352;--gold:#C9A24A;--gold-ink:#7A6224;--ink:#1C1C1C;--muted:#4D5A5F;--on-ocean:#C9D6DB;--st-line:#CFCAC3;--st-ink:#333231}
+:where(.pg-dommages-ouvrage) .on-d .ac, :where(.pg-dommages-ouvrage) .ac.lg {color:#E2C27A}
+:where(.pg-dommages-ouvrage) .ed {display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:center}
+:where(.pg-dommages-ouvrage) .ed .ph-w {border-radius:10px;overflow:hidden}
+:where(.pg-dommages-ouvrage) .ed .ph-w img {display:block;width:100%;height:520px;object-fit:cover;transition:transform .6s}
+:where(.pg-dommages-ouvrage) .ed .ph-w:hover img {transform:scale(1.025)}
+:where(.pg-dommages-ouvrage) .ed dl {margin-top:24px;border-top:1px solid var(--st-line)}
+:where(.pg-dommages-ouvrage) .ed dl>div {display:grid;grid-template-columns:132px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--st-line);font:400 16px/1.45 Montserrat,Arial,sans-serif;color:var(--ink)}
+:where(.pg-dommages-ouvrage) .ed dt {font-weight:600;color:var(--st-ink);font-size:14px;padding-top:2px}
+:where(.pg-dommages-ouvrage) .ed .lnk {margin-top:28px}
+:where(.pg-dommages-ouvrage) .s-duo {background:linear-gradient(180deg,#FFFFFF 0%,#F3F7F9 38%,#E6EEF2 100%)}
+:where(.pg-dommages-ouvrage) .s-duo .ed {position:relative}
+:where(.pg-dommages-ouvrage) .s-duo .ed .ph-w {border-radius:20px}
+:where(.pg-dommages-ouvrage) .s-duo .ed .ph-w img {height:560px}
+:where(.pg-dommages-ouvrage) .s-duo .ed .card {position:relative;z-index:2;background:#FFF;border-radius:20px;padding:36px 36px 32px;box-shadow:0 40px 80px -36px rgba(0,41,52,.35),0 2px 6px rgba(0,41,52,.06)}
+:where(.pg-dommages-ouvrage) .s-duo .ed .card.l {margin-left:-120px}
+:where(.pg-dommages-ouvrage) .s-duo .ed dl, :where(.pg-dommages-ouvrage) .s-duo .ed dl>div {border-color:#E3E8EA}
+:where(.pg-dommages-ouvrage) .s-duo .ruler10 {margin-top:88px}
+:where(.pg-dommages-ouvrage) .sec.s-duo {padding-bottom:56px}
+:where(.pg-dommages-ouvrage) .sec.s-cont {padding-top:72px}
+:where(.pg-dommages-ouvrage) .m .sec.s-duo {padding-bottom:40px}
+:where(.pg-dommages-ouvrage) .m .sec.s-cont {padding-top:40px}
+:where(.pg-dommages-ouvrage) .ten {font:300 120px/.85 Montserrat,Arial,sans-serif;letter-spacing:-0.05em;color:#A9822F}
+:where(.pg-dommages-ouvrage) .ten span {font-size:44px;letter-spacing:-0.02em;margin-left:8px}
+:where(.pg-dommages-ouvrage) .ten-h {margin-top:20px;font:500 34px/1.1 Montserrat,Arial,sans-serif;letter-spacing:-0.02em;color:var(--ocean)}
+:where(.pg-dommages-ouvrage) .s-cont {background:linear-gradient(180deg,#E6EEF2 0%,#FFFFFF 70%)}
+:where(.pg-dommages-ouvrage) .s-cont .zoom {border-radius:20px}
+:where(.pg-dommages-ouvrage) .chap {background:radial-gradient(120% 90% at 85% 0%,#14586E 0%,#073848 38%,#002934 75%);color:#FFF}
+:where(.pg-dommages-ouvrage) .chap h2 .ac {color:#E2C27A}
+:where(.pg-dommages-ouvrage) .chap .frame {border-radius:10px;overflow:hidden;height:100%;min-height:560px}
+:where(.pg-dommages-ouvrage) .chap .frame img {width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+:where(.pg-dommages-ouvrage) .chap .frame:hover img {transform:scale(1.02)}
+:where(.pg-dommages-ouvrage) .chap .facts li {display:grid;grid-template-columns:36px 1fr;gap:16px;padding:22px 0;border-top:1px solid rgba(255,255,255,.18)}
+:where(.pg-dommages-ouvrage) .chap .facts li:last-child {border-bottom:1px solid rgba(255,255,255,.18)}
+:where(.pg-dommages-ouvrage) .chap .facts .d {width:22px;height:2px;background:var(--gold);margin-top:14px}
+:where(.pg-dommages-ouvrage) .chap .facts h3 {font:400 24px/1.2 Montserrat,Arial,sans-serif;letter-spacing:-0.01em;color:#FFF}
+:where(.pg-dommages-ouvrage) .chap .facts p {margin-top:6px;font:400 16px/1.5 Montserrat,Arial,sans-serif;color:var(--on-ocean)}
+:where(.pg-dommages-ouvrage) .goal {margin-top:64px;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:14px 14px 14px 28px;border:1.5px solid var(--gold);border-radius:999px;background:linear-gradient(90deg,rgba(201,162,74,.22),rgba(201,162,74,.06))}
+:where(.pg-dommages-ouvrage) .goal p {display:flex;gap:14px;align-items:center;font:500 18px/1.4 Montserrat,Arial,sans-serif;color:#FFF}
+:where(.pg-dommages-ouvrage) .goal i {width:10px;height:10px;background:var(--gold);transform:rotate(45deg);flex:0 0 auto}
+:where(.pg-dommages-ouvrage) .goal .btn {background:#C9A24A;color:#1C1C1C}
+:where(.pg-dommages-ouvrage) .goal .btn:hover {background:#D6B262}
+:where(.pg-dommages-ouvrage) .prep5 {position:relative;padding:120px 0;overflow:hidden;color:var(--ink)}
+:where(.pg-dommages-ouvrage) .prep5 .bgp {position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+:where(.pg-dommages-ouvrage) .prep5::before {content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(0,41,52,.25) 0%,rgba(0,41,52,.55) 100%)}
+:where(.pg-dommages-ouvrage) .prep5 .shell {position:relative;z-index:2}
+:where(.pg-dommages-ouvrage) .prep5 .float {max-width:1040px;margin:0 auto;background:#FFF;border-radius:24px;padding:64px 72px 56px;box-shadow:0 50px 100px -40px rgba(0,0,0,.55)}
+:where(.pg-dommages-ouvrage) .prep5 h2 {text-align:center;color:var(--ocean)}
+:where(.pg-dommages-ouvrage) .prep5 .lead {text-align:center;margin:18px auto 0;max-width:620px;color:#4D5A5F}
+:where(.pg-dommages-ouvrage) .prep5 .lst {display:grid;grid-template-columns:1fr 1fr;column-gap:48px;margin-top:44px}
+:where(.pg-dommages-ouvrage) .prep5 .lst h3 {font:600 15px/1.3 Montserrat,Arial,sans-serif;color:var(--ocean);padding-bottom:12px;border-bottom:2px solid var(--ocean)}
+:where(.pg-dommages-ouvrage) .prep5 .lst li {display:grid;grid-template-columns:20px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid #E3E8EA;font:500 16.5px/1.35 Montserrat,Arial,sans-serif}
+:where(.pg-dommages-ouvrage) .prep5 .doc {color:#A9822F;margin-top:1px}
+:where(.pg-dommages-ouvrage) .prep5 .note {text-align:center;margin-top:14px;font:500 14px/1.45 Montserrat,Arial,sans-serif;color:#4D5A5F}
+:where(.pg-dommages-ouvrage) .act5 {background:linear-gradient(180deg,#F7F1E4 0%,#FFFFFF 100%);color:var(--ink)}
+:where(.pg-dommages-ouvrage) .act5 .wrapc {display:grid;grid-template-columns:7fr 5fr;gap:0;border-radius:24px;overflow:hidden;box-shadow:0 50px 100px -50px rgba(0,41,52,.45)}
+:where(.pg-dommages-ouvrage) .act5 .fpan {background:#FFF;padding:64px 56px;display:flex;flex-direction:column;justify-content:center}
+:where(.pg-dommages-ouvrage) .act5 .fpan h2 {color:var(--ocean)}
+:where(.pg-dommages-ouvrage) .act5 .fpan .t-lead {margin-top:16px;color:#4D5A5F;max-width:520px}
+:where(.pg-dommages-ouvrage) .act5 .btns {display:flex;gap:16px;align-items:center;margin-top:32px;flex-wrap:wrap}
+:where(.pg-dommages-ouvrage) .act5 .btns .btn {width:auto;margin:0}
+:where(.pg-dommages-ouvrage) .act5 .call-a {background:#FFF;color:var(--ink)}
+:where(.pg-dommages-ouvrage) .act5 .call-a .k {color:#7A6224}
+:where(.pg-dommages-ouvrage) .act5 .ph {position:relative;min-height:480px}
+:where(.pg-dommages-ouvrage) .act5 .ph img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:0}
+:where(.pg-dommages-ouvrage) .rel-card {border-radius:20px!important;border-color:#E3E8EA!important}
+:where(.pg-dommages-ouvrage) .m .ed {grid-template-columns:minmax(0,1fr);row-gap:24px}
+:where(.pg-dommages-ouvrage) .m .ed>* {grid-column:auto!important;order:0!important}
+:where(.pg-dommages-ouvrage) .m .s-duo .ed .card.l {margin:-48px 12px 0}
+:where(.pg-dommages-ouvrage) .m .s-duo .ed .ph-w img {height:260px}
+:where(.pg-dommages-ouvrage) .m .s-duo .ed .card {padding:24px 20px}
+:where(.pg-dommages-ouvrage) .m .s-duo .ruler10 {margin-top:48px}
+:where(.pg-dommages-ouvrage) .m .ten {font-size:88px}
+:where(.pg-dommages-ouvrage) .m .ten span {font-size:34px}
+:where(.pg-dommages-ouvrage) .m .ten-h {font-size:26px}
+:where(.pg-dommages-ouvrage) .m .ed dl>div {grid-template-columns:minmax(0,1fr);gap:4px}
+:where(.pg-dommages-ouvrage) .m .chap .frame {min-height:0;height:240px}
+:where(.pg-dommages-ouvrage) .m .chap .facts h3 {font-size:20px}
+:where(.pg-dommages-ouvrage) .m .goal {flex-direction:column;align-items:stretch;padding:20px 16px;margin-top:40px;border-radius:18px}
+:where(.pg-dommages-ouvrage) .m .goal p {font-size:16px;align-items:flex-start}
+:where(.pg-dommages-ouvrage) .m .goal i {margin-top:7px}
+:where(.pg-dommages-ouvrage) .m .prep5 {padding:56px 0}
+:where(.pg-dommages-ouvrage) .m .prep5 .float {padding:36px 20px 32px;border-radius:18px}
+:where(.pg-dommages-ouvrage) .m .prep5 .lst {grid-template-columns:minmax(0,1fr);row-gap:28px}
+:where(.pg-dommages-ouvrage) .m .prep5 .lst li {font-size:15.5px}
+:where(.pg-dommages-ouvrage) .m .act5 .wrapc {grid-template-columns:minmax(0,1fr)}
+:where(.pg-dommages-ouvrage) .m .act5 .fpan {padding:36px 20px}
+:where(.pg-dommages-ouvrage) .m .act5 .ph {min-height:260px;order:-1}
+:where(.pg-dommages-ouvrage) .m .act5 .btns .btn {width:100%}
+@media (min-width:768px) and (max-width:1023px) {
+  .e:where(.pg-dommages-ouvrage) .cols {grid-template-columns:minmax(0,1fr)!important;row-gap:24px}
+  .e:where(.pg-dommages-ouvrage) .cols>* {grid-column:auto!important;grid-row:auto!important}
+  .e:where(.pg-dommages-ouvrage) .film .foot {grid-template-columns:minmax(0,1fr);row-gap:16px}
+  .e:where(.pg-dommages-ouvrage) .film .foot>* {grid-column:auto!important}
+  .e:where(.pg-dommages-ouvrage) .ph-h {height:auto!important}
+  .e:where(.pg-dommages-ouvrage) .bx {height:auto!important}
+  .e:where(.pg-dommages-ouvrage) .crumbs a, .e:where(.pg-dommages-ouvrage) .crumbs span {min-height:44px;align-items:center}
+  .e:where(.pg-dommages-ouvrage) .hdr .logo {min-height:44px;align-items:center}
+  .e:where(.pg-dommages-ouvrage) .film {height:auto!important}
+  .e:where(.pg-dommages-ouvrage) .sheet .two {grid-template-columns:1fr!important}
+  .e:where(.pg-dommages-ouvrage) .tri>div {grid-column:auto!important}
+  .e:where(.pg-dommages-ouvrage) .ed {grid-template-columns:minmax(0,1fr);row-gap:24px}
+  .e:where(.pg-dommages-ouvrage) .ed>* {grid-column:auto!important}
+  .e:where(.pg-dommages-ouvrage) .ed dl>div {grid-template-columns:minmax(0,1fr)}
+  .e:where(.pg-dommages-ouvrage) .chap .frame {min-height:0}
+  .e:where(.pg-dommages-ouvrage) .prep5 .lst {grid-template-columns:minmax(0,1fr);row-gap:28px}
+  .e:where(.pg-dommages-ouvrage) .act5 .wrapc {grid-template-columns:minmax(0,1fr)}
+  .e:where(.pg-dommages-ouvrage) .act5 .ph {min-height:260px}
+}
+@media (min-width:768px) and (max-width:1023px) {
+  .e:where(.pg-dommages-ouvrage) .yrs>span:nth-child(4n) {display:none}
+  .e:where(.pg-dommages-ouvrage) .s-duo .ed .card.l {margin:-64px 24px 0!important}
+  .e:where(.pg-dommages-ouvrage) .s-duo .ed .ph-w img {height:420px}
+  .e:where(.pg-dommages-ouvrage) .chap .frame {min-height:0;height:360px}
+  .e:where(.pg-dommages-ouvrage) .act5 .wrapc {grid-template-columns:minmax(0,1fr)}
+  .e:where(.pg-dommages-ouvrage) .act5 .ph {min-height:320px;order:-1}
+}
+@media (max-width:767px) {
+  .e:where(.pg-dommages-ouvrage) .shell {padding:0 16px}
+  .e:where(.pg-dommages-ouvrage) .sec {padding:56px 0}
+  .e:where(.pg-dommages-ouvrage) .sec-s {padding:44px 0}
+  .e:where(.pg-dommages-ouvrage) .cols {grid-template-columns:minmax(0,1fr)!important;row-gap:24px}
+  .e:where(.pg-dommages-ouvrage) .cols>* {grid-column:auto!important;grid-row:auto!important}
+  .e:where(.pg-dommages-ouvrage) .t-display {font-size:56px}
+  .e:where(.pg-dommages-ouvrage) .stat {font-size:72px}
+  .e:where(.pg-dommages-ouvrage) .t-h1 {font-size:38px;line-height:1;letter-spacing:-0.03em}
+  .e:where(.pg-dommages-ouvrage) .t-h2 {font-size:32px;line-height:1.02;letter-spacing:-0.03em}
+  .e:where(.pg-dommages-ouvrage) .t-h3 {font-size:24px}
+  .e:where(.pg-dommages-ouvrage) .t-statement {font-size:26px}
+  .e:where(.pg-dommages-ouvrage) .t-lead {font-size:16px}
+  .e:where(.pg-dommages-ouvrage) .btn {width:100%}
+  .e:where(.pg-dommages-ouvrage) .hide-m {display:none!important}
+  .e:where(.pg-dommages-ouvrage) .only-d {display:none!important}
+  .e:where(.pg-dommages-ouvrage) .only-m {display:block}
+  .e:where(.pg-dommages-ouvrage) .film {margin:8px 8px 0;border-radius:10px}
+  .e:where(.pg-dommages-ouvrage) .film .foot {grid-template-columns:minmax(0,1fr);padding:24px 16px 28px;row-gap:16px}
+  .e:where(.pg-dommages-ouvrage) .film .foot>* {grid-column:auto!important}
+  .e:where(.pg-dommages-ouvrage) .ph-h {height:auto!important;aspect-ratio:4/3}
+  .e:where(.pg-dommages-ouvrage) .tl .lane {grid-template-columns:minmax(0,1fr)!important;row-gap:8px;padding:12px 0}
+  .e:where(.pg-dommages-ouvrage) .tl .lane>* {grid-column:auto!important}
+  .e:where(.pg-dommages-ouvrage) .hdr {height:64px;padding:0 12px 0 16px;gap:8px}
+  .e:where(.pg-dommages-ouvrage) .acts {flex-direction:column;align-items:stretch!important}
+  .e:where(.pg-dommages-ouvrage) .bx {height:auto!important}
+  .e:where(.pg-dommages-ouvrage) .tl .axis {display:none!important}
+  .e:where(.pg-dommages-ouvrage) .row5 {grid-template-columns:72px 1fr!important;row-gap:8px!important}
+  .e:where(.pg-dommages-ouvrage) .row5>span:nth-child(3) {grid-column:1 / -1}
+  .e:where(.pg-dommages-ouvrage) .row5>span:nth-child(4), .e:where(.pg-dommages-ouvrage) .row5>span:nth-child(5) {display:none}
+  .e:where(.pg-dommages-ouvrage) .crumbs a, .e:where(.pg-dommages-ouvrage) .crumbs span {min-height:44px;display:inline-flex;align-items:center}
+  .e:where(.pg-dommages-ouvrage) .hdr .logo {min-height:44px;display:inline-flex;align-items:center}
+  .e:where(.pg-dommages-ouvrage) .hdr .call-a.sm, .e:where(.pg-dommages-ouvrage) .hdr button {height:44px!important}
+  .e:where(.pg-dommages-ouvrage) .acts .call-a {justify-content:flex-start}
+  .e:where(.pg-dommages-ouvrage) .film {height:auto!important}
+  .e:where(.pg-dommages-ouvrage) .film .pic {height:300px;flex:none}
+  .e:where(.pg-dommages-ouvrage) .acc .body {padding:0 0 22px 0}
+  .e:where(.pg-dommages-ouvrage) .big10 {font-size:120px}
+  .e:where(.pg-dommages-ouvrage) .cov thead {display:none}
+  .e:where(.pg-dommages-ouvrage) .cov, .e:where(.pg-dommages-ouvrage) .cov tbody, .e:where(.pg-dommages-ouvrage) .cov tr, .e:where(.pg-dommages-ouvrage) .cov td {display:block;width:100%!important}
+  .e:where(.pg-dommages-ouvrage) .cov tr {padding:18px 0;border-bottom:1px solid #D9D9D9}
+  .e:where(.pg-dommages-ouvrage) .cov td {border:0;padding:4px 0}
+  .e:where(.pg-dommages-ouvrage) .ruler .row, .e:where(.pg-dommages-ouvrage) .ruler .ax {grid-template-columns:110px 40px repeat(10,minmax(0,1fr))}
+  .e:where(.pg-dommages-ouvrage) .ruler .ax span {font-size:10px;padding-left:2px}
+  .e:where(.pg-dommages-ouvrage) .ruler .ax span.hm {color:transparent}
+  .e:where(.pg-dommages-ouvrage) .ruler .nm {font-size:13px}
+  .e:where(.pg-dommages-ouvrage) .ruler .nm small {display:none}
+  .e:where(.pg-dommages-ouvrage) .sheet .sh-h, .e:where(.pg-dommages-ouvrage) .sheet .sh-b {padding-left:18px;padding-right:18px}
+  .e:where(.pg-dommages-ouvrage) .sheet .two {grid-template-columns:1fr!important}
+  .e:where(.pg-dommages-ouvrage) .tri>div {grid-column:auto!important}
+  .e:where(.pg-dommages-ouvrage) .mv {display:block}
+  .e:where(.pg-dommages-ouvrage) .miles {display:none}
+  .e:where(.pg-dommages-ouvrage) .faq5 {padding:56px 0!important}
+  .e:where(.pg-dommages-ouvrage) .faq5 .fcard {padding:4px 16px}
+  .e:where(.pg-dommages-ouvrage) .faq5 .faq-ph {display:none}
+  .e:where(.pg-dommages-ouvrage) .sec.s-duo {padding-bottom:40px}
+  .e:where(.pg-dommages-ouvrage) .sec.s-cont {padding-top:40px}
+  .e:where(.pg-dommages-ouvrage) .ed {grid-template-columns:minmax(0,1fr);row-gap:24px}
+  .e:where(.pg-dommages-ouvrage) .ed>* {grid-column:auto!important;order:0!important}
+  .e:where(.pg-dommages-ouvrage) .s-duo .ed .card.l {margin:-48px 12px 0}
+  .e:where(.pg-dommages-ouvrage) .s-duo .ed .ph-w img {height:260px}
+  .e:where(.pg-dommages-ouvrage) .s-duo .ed .card {padding:24px 20px}
+  .e:where(.pg-dommages-ouvrage) .s-duo .ruler10 {margin-top:48px}
+  .e:where(.pg-dommages-ouvrage) .ten {font-size:88px}
+  .e:where(.pg-dommages-ouvrage) .ten span {font-size:34px}
+  .e:where(.pg-dommages-ouvrage) .ten-h {font-size:26px}
+  .e:where(.pg-dommages-ouvrage) .ed dl>div {grid-template-columns:minmax(0,1fr);gap:4px}
+  .e:where(.pg-dommages-ouvrage) .chap .frame {min-height:0;height:240px}
+  .e:where(.pg-dommages-ouvrage) .chap .facts h3 {font-size:20px}
+  .e:where(.pg-dommages-ouvrage) .goal {flex-direction:column;align-items:stretch;padding:20px 16px;margin-top:40px;border-radius:18px}
+  .e:where(.pg-dommages-ouvrage) .goal p {font-size:16px;align-items:flex-start}
+  .e:where(.pg-dommages-ouvrage) .goal i {margin-top:7px}
+  .e:where(.pg-dommages-ouvrage) .prep5 {padding:56px 0}
+  .e:where(.pg-dommages-ouvrage) .prep5 .float {padding:36px 20px 32px;border-radius:18px}
+  .e:where(.pg-dommages-ouvrage) .prep5 .lst {grid-template-columns:minmax(0,1fr);row-gap:28px}
+  .e:where(.pg-dommages-ouvrage) .prep5 .lst li {font-size:15.5px}
+  .e:where(.pg-dommages-ouvrage) .act5 .wrapc {grid-template-columns:minmax(0,1fr)}
+  .e:where(.pg-dommages-ouvrage) .act5 .fpan {padding:36px 20px}
+  .e:where(.pg-dommages-ouvrage) .act5 .ph {min-height:260px;order:-1}
+  .e:where(.pg-dommages-ouvrage) .act5 .btns .btn {width:100%}
+  .e:where(.pg-dommages-ouvrage) .rd1 {height:auto!important}
+  .e:where(.pg-dommages-ouvrage) .rd2 {height:12px!important;border-radius:6px!important}
+  .e:where(.pg-dommages-ouvrage) .rd3 {font:600 14px/1.3 Montserrat,Arial,sans-serif!important}
+  .e:where(.pg-dommages-ouvrage) .rd4 {display:flex!important;flex-direction:column!important;gap:20px!important;margin-top:28px!important;grid-column:auto!important}
+  .e:where(.pg-dommages-ouvrage) .rd5 {display:block!important;grid-template-columns:none!important;min-height:0!important}
+  .e:where(.pg-dommages-ouvrage) .rd6 {height:220px!important;min-height:0!important}
+  .e:where(.pg-dommages-ouvrage) .rd7 {padding:22px 20px 24px!important}
+  .e:where(.pg-dommages-ouvrage) .rd8 {margin-top:10px!important}
+  .e:where(.pg-dommages-ouvrage) .rd9 {margin-top:16px!important;padding-top:0!important}
+  .e:where(.pg-dommages-ouvrage) .rd10 {display:block!important;grid-template-columns:none!important;min-height:0!important}
+  .e:where(.pg-dommages-ouvrage) .rd11 {height:220px!important;min-height:0!important}
+  .e:where(.pg-dommages-ouvrage) .rd12 {padding:22px 20px 24px!important}
+  .e:where(.pg-dommages-ouvrage) .rd13 {margin-top:10px!important}
+  .e:where(.pg-dommages-ouvrage) .rd14 {margin-top:16px!important;padding-top:0!important}
+  .e:where(.pg-dommages-ouvrage) .yrs>span:nth-child(2n):not(:nth-child(2)):not(:nth-child(12)):not(:nth-child(22)) {display:none}
+}
+@media (min-width:1024px) and (max-width:1180px) {
+  .e:where(.pg-dommages-ouvrage) .rel-card {grid-template-columns:200px minmax(0,1fr)!important}
+  .e:where(.pg-dommages-ouvrage) .rel-card .t-h3 {font-size:24px}
+}

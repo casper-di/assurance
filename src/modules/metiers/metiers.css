@@ -1,0 +1,270 @@
+/* Styles propres à la page, limités à .pg-metiers. */
+:where(.pg-metiers) .explore {display:inline-flex;align-items:center;min-height:44px;gap:6px;text-decoration:none;color:#002934;font:600 13.5px/1.5 Montserrat,Arial,sans-serif}
+:where(.pg-metiers) .sec {padding:112px 0}
+:where(.pg-metiers) .sec-s {padding:80px 0}
+:where(.pg-metiers) .cols {display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;row-gap:32px}
+:where(.pg-metiers) .hdr {position:relative;z-index:3;height:80px;display:flex;align-items:center;gap:40px;padding:0 24px;background:#FFF;border-bottom:1px solid #E5E4E4}
+:where(.pg-metiers) .hdr .logo {font:600 20px/1 Montserrat,Arial,sans-serif;letter-spacing:.02em;text-decoration:none;color:#000;flex:0 0 auto}
+:where(.pg-metiers) .crumbs {display:flex;gap:10px;font:500 13px/1.3 Montserrat,Arial,sans-serif;color:#666}
+:where(.pg-metiers) .crumbs a {color:#666;text-decoration:none}
+:where(.pg-metiers) .crumbs a:hover {color:#000;text-decoration:underline}
+:where(.pg-metiers) .film {position:relative;margin:16px 16px 0;border-radius:12px;overflow:hidden;background:#080C0E;color:#FFF;display:flex;flex-direction:column}
+:where(.pg-metiers) .film .pic {position:relative;flex:1 1 auto;min-height:0;overflow:hidden}
+:where(.pg-metiers) .film .pic img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+:where(.pg-metiers) .film:hover .pic img {transform:scale(1.02)}
+:where(.pg-metiers) .film .foot {padding:40px 32px 40px;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:end}
+:where(.pg-metiers) .zoom img {transition:transform .6s}
+:where(.pg-metiers) .zoom:hover img {transform:scale(1.025)}
+:where(.pg-metiers) .ruled>li, :where(.pg-metiers) .ruled>div {border-top:1px solid #BFBFBF;padding:20px 0}
+:where(.pg-metiers) .ruled>li:last-child, :where(.pg-metiers) .ruled>div:last-child {border-bottom:1px solid #BFBFBF}
+:where(.pg-metiers) .on-dark .ruled>li, :where(.pg-metiers) .on-dark .ruled>div {border-color:rgba(255,255,255,.22)}
+:where(.pg-metiers) .ico {display:inline-flex;width:28px;height:28px;border-radius:50%;align-items:center;justify-content:center;flex:0 0 auto}
+:where(.pg-metiers) .ico.yes {background:#002934;color:#FFF}
+:where(.pg-metiers) .ico.no {border:1px solid #BFBFBF;color:#666}
+:where(.pg-metiers) .box {width:22px;height:22px;border:1.5px solid #002934;border-radius:4px;flex:0 0 auto;margin-top:1px}
+:where(.pg-metiers) .tl {position:relative}
+:where(.pg-metiers) .tl .axis {display:grid;font:500 13px/1.3 Montserrat,Arial,sans-serif;color:#666}
+:where(.pg-metiers) .tl .t-cap {font-size:14px;color:#333}
+:where(.pg-metiers) .tl .lane {display:grid;align-items:center;column-gap:0;min-height:56px;border-top:1px solid #E5E4E4}
+:where(.pg-metiers) .tl .bar {height:28px;border-radius:4px}
+:where(.pg-metiers) .inv {background:#1C1C1C;color:#FFF}
+:where(.pg-metiers) .sky {background:#DBE8EF}
+:where(.pg-metiers) .stat {font-weight:300;font-size:120px;line-height:.9;letter-spacing:-0.04em}
+:where(.pg-metiers) .pill-step {display:inline-flex;align-items:center;height:28px;padding:0 12px;border-radius:80px;font:600 12.5px/1 Montserrat,Arial,sans-serif}
+:where(.pg-metiers) .cardlink {display:block;text-decoration:none;color:inherit;transition:transform .2s}
+:where(.pg-metiers) .cardlink:hover {transform:translateY(-2px)}
+:where(.pg-metiers) .ulink {color:#002934;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+:where(.pg-metiers) .opt {display:flex;align-items:center;gap:14px;min-height:64px;padding:0 20px;border:1px solid #BFBFBF;border-radius:8px;font:500 15px/1.3 Montserrat,Arial,sans-serif;cursor:pointer;background:#FFF}
+:where(.pg-metiers) .opt.is-sel {border-color:#002934;box-shadow:0 0 0 1px #002934}
+:where(.pg-metiers) .opt .dot {width:20px;height:20px;border-radius:50%;border:1.5px solid #666;flex:0 0 auto}
+:where(.pg-metiers) .opt.is-sel .dot {border-color:#002934;background:radial-gradient(circle,#002934 0 5px,transparent 6px)}
+:where(.pg-metiers) .prog {display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+:where(.pg-metiers) .prog i {display:block;height:4px;border-radius:4px;background:#E5E4E4}
+:where(.pg-metiers) .prog i.on {background:#002934}
+:where(.pg-metiers) .state {font:600 12px/1 Montserrat,Arial,sans-serif;color:#666;border:1px dashed #BFBFBF;border-radius:80px;padding:8px 12px;display:inline-block}
+:where(.pg-metiers) .map {position:relative;border-radius:8px;overflow:hidden;background:#E9EEF0}
+:where(.pg-metiers) .toc a {display:flex;align-items:center;min-height:44px;text-decoration:none;color:#000;border-top:1px solid #E5E4E4;font-size:15px}
+:where(.pg-metiers) .toc a.is-active {font-weight:600;color:#002934}
+:where(.pg-metiers) .m .shell {padding:0 16px}
+:where(.pg-metiers) .m .sec {padding:56px 0}
+:where(.pg-metiers) .m .sec-s {padding:44px 0}
+:where(.pg-metiers) .m .cols {grid-template-columns:minmax(0,1fr)!important;row-gap:24px}
+:where(.pg-metiers) .m .cols>* {grid-column:auto!important;grid-row:auto!important}
+:where(.pg-metiers) .m .t-display {font-size:56px}
+:where(.pg-metiers) .m .stat {font-size:72px}
+:where(.pg-metiers) .m .t-h1 {font-size:38px;line-height:1;letter-spacing:-0.03em}
+:where(.pg-metiers) .m .t-h2 {font-size:32px;line-height:1.02;letter-spacing:-0.03em}
+:where(.pg-metiers) .m .t-h3 {font-size:24px}
+:where(.pg-metiers) .m .t-statement {font-size:26px}
+:where(.pg-metiers) .m .t-lead {font-size:16px}
+:where(.pg-metiers) .m .btn {width:100%}
+:where(.pg-metiers) .m .hide-m {display:none!important}
+:where(.pg-metiers) .m .only-d {display:none!important}
+:where(.pg-metiers) .m .only-m {display:block}
+:where(.pg-metiers) .m .film {margin:8px 8px 0;border-radius:10px}
+:where(.pg-metiers) .m .film .foot {grid-template-columns:minmax(0,1fr);padding:24px 16px 28px;row-gap:16px}
+:where(.pg-metiers) .m .film .foot>* {grid-column:auto!important}
+:where(.pg-metiers) .m .ph-h {height:auto!important;aspect-ratio:4/3}
+:where(.pg-metiers) .m .tl .lane {grid-template-columns:minmax(0,1fr)!important;row-gap:8px;padding:12px 0}
+:where(.pg-metiers) .m .tl .lane>* {grid-column:auto!important}
+:where(.pg-metiers) .m .hdr {height:64px;padding:0 12px 0 16px;gap:8px}
+:where(.pg-metiers) .m .acts {flex-direction:column;align-items:stretch!important}
+:where(.pg-metiers) .m .bx {height:auto!important}
+:where(.pg-metiers) .m .tl .axis {display:none!important}
+:where(.pg-metiers) .m .row5 {grid-template-columns:72px 1fr!important;row-gap:8px!important}
+:where(.pg-metiers) .m .row5>span:nth-child(3) {grid-column:1 / -1}
+:where(.pg-metiers) .m .row5>span:nth-child(4), :where(.pg-metiers) .m .row5>span:nth-child(5) {display:none}
+:where(.pg-metiers) .m .crumbs a, :where(.pg-metiers) .m .crumbs span {min-height:44px;display:inline-flex;align-items:center}
+:where(.pg-metiers) .m .hdr .logo {min-height:44px;display:inline-flex;align-items:center}
+:where(.pg-metiers) .m .hdr .call-a.sm, :where(.pg-metiers) .m .hdr button {height:44px!important}
+:where(.pg-metiers) .m .acts .call-a {justify-content:flex-start}
+:where(.pg-metiers) .m .film {height:auto!important}
+:where(.pg-metiers) .m .film .pic {height:300px;flex:none}
+:where(.pg-metiers) .acc .body {padding:0 66px 28px 66px}
+:where(.pg-metiers) .m .acc .body {padding:0 0 22px 0}
+.pg-me:where(.pg-metiers) {--encre:#002934;--cobalt:#002934;--cobalt-d:#0F4352;--ciel:#E6EEF2;--ciel-2:#F3F7F9;--mute:#4D5A5F}
+.pg-me:where(.pg-metiers) .chips {display:flex;flex-wrap:wrap;gap:6px}
+.pg-me:where(.pg-metiers) .chip {display:inline-flex;align-items:center;height:28px;padding:0 11px;border-radius:99px;background:var(--ciel);color:var(--encre);font:600 12.5px/1 Montserrat,Arial,sans-serif}
+.pg-me:where(.pg-metiers) .btn-cob {background:var(--cobalt);color:#FFF}
+.pg-me:where(.pg-metiers) .btn-cob:hover {background:var(--cobalt-d)}
+.pg-me:where(.pg-metiers) .explore {color:var(--encre)}
+.pg-me:where(.pg-metiers) .call-a {background:#FFF;color:var(--encre);border-color:var(--cobalt);-webkit-backdrop-filter:none;backdrop-filter:none}
+.pg-me:where(.pg-metiers) .call-a .disk {background:var(--cobalt);color:#FFF}
+.pg-me:where(.pg-metiers) .call-a .k {color:var(--cobalt)}
+.pg-me:where(.pg-metiers) .call-a:hover {background:var(--cobalt);color:#FFF}
+.pg-me:where(.pg-metiers) .call-a:hover .disk {background:#FFF;color:var(--cobalt)}
+.pg-me:where(.pg-metiers) .call-a:hover .k {color:#DCE6FA}
+.pg-me:where(.pg-metiers) h2.big {font:400 52px/1.02 Montserrat,Arial,sans-serif;letter-spacing:-0.03em;color:var(--encre)}
+:where(.pg-metiers) .me1 {background:linear-gradient(165deg,#E6EEF2 0%,#F3F7F9 45%,#FFFFFF 100%);padding:40px 0 96px}
+:where(.pg-metiers) .me1 .shell {display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:stretch}
+:where(.pg-metiers) .me1 .crumbs a, :where(.pg-metiers) .me1 .crumbs span {color:var(--encre)}
+:where(.pg-metiers) .me1 h1 {margin-top:28px;font:400 66px/1 Montserrat,Arial,sans-serif;letter-spacing:-0.035em;color:var(--encre)}
+:where(.pg-metiers) .me1 .lead {margin-top:20px;font:400 18px/1.55 Montserrat,Arial,sans-serif;color:#4D5A5F;max-width:540px}
+:where(.pg-metiers) .me1 .chooser {margin-top:36px;background:#FFF;border-radius:20px;padding:24px 24px 14px;box-shadow:0 40px 80px -50px rgba(0,41,52,.55)}
+:where(.pg-metiers) .me1 .chooser h2 {font:500 22px/1.2 Montserrat,Arial,sans-serif;color:var(--encre)}
+:where(.pg-metiers) .me1 .chooser ul {margin-top:12px;list-style:none;padding:0}
+:where(.pg-metiers) .me1 .chooser li+li {border-top:1px solid #E4EAF1}
+:where(.pg-metiers) .me1 .chooser a {display:grid;grid-template-columns:minmax(0,1fr) auto 40px;gap:16px;align-items:center;min-height:76px;padding:10px 8px;border-radius:10px;text-decoration:none;color:var(--encre);transition:background-color .2s}
+:where(.pg-metiers) .me1 .chooser a:hover {background:var(--ciel-2)}
+:where(.pg-metiers) .me1 .chooser b {display:block;font:600 17px/1.25 Montserrat,Arial,sans-serif}
+:where(.pg-metiers) .me1 .chooser small {display:block;margin-top:3px;font:400 14px/1.4 Montserrat,Arial,sans-serif;color:var(--mute)}
+:where(.pg-metiers) .me1 .chooser .go {width:40px;height:40px;border-radius:50%;background:var(--cobalt);color:#FFF;display:grid;place-items:center;transition:transform .2s}
+:where(.pg-metiers) .me1 .chooser a:hover .go {transform:translateX(2px)}
+:where(.pg-metiers) .me1 .pic {position:relative;border-radius:20px;overflow:hidden;min-height:640px}
+:where(.pg-metiers) .me1 .pic img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%}
+:where(.pg-metiers) .mep .stage {position:relative;border-radius:20px;overflow:hidden;min-height:680px}
+:where(.pg-metiers) .mep .stage>img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s}
+:where(.pg-metiers) .mep .stage:hover>img {transform:scale(1.02)}
+:where(.pg-metiers) .mep .card {position:absolute;z-index:2;right:32px;top:50%;transform:translateY(-50%);width:480px;background:#FFF;border-radius:20px;padding:36px 32px 30px;display:flex;flex-direction:column;box-shadow:0 40px 90px -40px rgba(0,0,0,.5)}
+:where(.pg-metiers) .mep .card p.lead {margin-top:14px;font:400 17px/1.55 Montserrat,Arial,sans-serif;color:#4D5A5F}
+:where(.pg-metiers) .mep .spec {margin-top:24px;border-top:1px solid #E4EAF1}
+:where(.pg-metiers) .mep .spec>div {display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;align-items:center;padding:14px 0;border-bottom:1px solid #E4EAF1}
+:where(.pg-metiers) .mep .spec span {font:500 14px/1.35 Montserrat,Arial,sans-serif;color:var(--mute)}
+:where(.pg-metiers) .mep .card .btn {align-self:flex-start;width:auto}
+:where(.pg-metiers) .me2 {background:var(--ciel-2)}
+:where(.pg-metiers) .me2 .pair {display:grid;grid-template-columns:1fr 1fr;gap:24px}
+:where(.pg-metiers) .me2 article {background:#FFF;border-radius:20px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 30px 70px -55px rgba(0,41,52,.5);transition:transform .25s}
+:where(.pg-metiers) .me2 article:hover {transform:translateY(-2px)}
+:where(.pg-metiers) .me2 .ph {height:400px;overflow:hidden}
+:where(.pg-metiers) .me2 .ph img {width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+:where(.pg-metiers) .me2 article:hover .ph img {transform:scale(1.03)}
+:where(.pg-metiers) .me2 .tx {padding:32px 32px 28px;display:flex;flex-direction:column;gap:16px;flex:1}
+:where(.pg-metiers) .me2 h2 {font:400 38px/1.05 Montserrat,Arial,sans-serif;letter-spacing:-0.025em;color:var(--encre)}
+:where(.pg-metiers) .me2 p {font:400 17px/1.55 Montserrat,Arial,sans-serif;color:#4D5A5F}
+:where(.pg-metiers) .me2 .ft {margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+:where(.pg-metiers) .mea .ctab {border-radius:22px;background:linear-gradient(120deg,#E6EEF2 0%,#F3F7F9 55%,#FFFFFF 100%);padding:48px;display:grid;grid-template-columns:7fr 5fr;gap:32px;align-items:stretch}
+:where(.pg-metiers) .mea .lead {margin-top:16px;font:400 18px/1.55 Montserrat,Arial,sans-serif;color:#4D5A5F;max-width:520px}
+:where(.pg-metiers) .mea form {margin-top:32px;background:#FFF;border-radius:20px;padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+:where(.pg-metiers) .mea form .full {grid-column:1 / -1}
+:where(.pg-metiers) .mea .inp:focus {border-color:var(--cobalt);box-shadow:0 0 0 1px var(--cobalt);outline:none}
+:where(.pg-metiers) .mea form .row {display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+:where(.pg-metiers) .mea .pic {position:relative;border-radius:20px;overflow:hidden;min-height:520px}
+:where(.pg-metiers) .mea .pic img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+:where(.pg-metiers) .mea .pic:hover img {transform:scale(1.03)}
+:where(.pg-metiers) .m .me1 {padding:20px 0 40px}
+:where(.pg-metiers) .m .me1 .shell {grid-template-columns:minmax(0,1fr);row-gap:24px}
+:where(.pg-metiers) .m .me1 .shell>* {grid-column:auto!important}
+:where(.pg-metiers) .m .me1 h1 {font-size:38px;margin-top:20px}
+:where(.pg-metiers) .m .me1 .lead {font-size:16px}
+:where(.pg-metiers) .m .me1 .chooser {padding:16px 12px 8px;margin-top:24px}
+:where(.pg-metiers) .m .me1 .chooser a {grid-template-columns:minmax(0,1fr) 40px}
+:where(.pg-metiers) .m .me1 .chooser a .chips {display:none}
+:where(.pg-metiers) .m .me1 .pic {min-height:220px}
+:where(.pg-metiers) .m .pg-me h2.big {font-size:32px}
+:where(.pg-metiers) .m .mep .stage {min-height:0;display:flex;flex-direction:column;background:var(--ciel-2)}
+:where(.pg-metiers) .m .mep .stage>img {position:relative;height:240px}
+:where(.pg-metiers) .m .mep .card {position:relative;right:auto;top:auto;bottom:auto;transform:none;width:auto;margin:-36px 10px 10px;padding:24px 18px}
+:where(.pg-metiers) .m .mep .spec>div {grid-template-columns:minmax(0,1fr);gap:8px}
+:where(.pg-metiers) .m .mep .card .btn {margin-top:24px;width:100%}
+:where(.pg-metiers) .m .me2 .pair {grid-template-columns:minmax(0,1fr)}
+:where(.pg-metiers) .m .me2 .ph {height:220px}
+:where(.pg-metiers) .m .me2 .tx {padding:22px 18px}
+:where(.pg-metiers) .m .me2 h2 {font-size:28px}
+:where(.pg-metiers) .m .mea .ctab {grid-template-columns:minmax(0,1fr);padding:24px 14px}
+:where(.pg-metiers) .m .mea form {grid-template-columns:minmax(0,1fr);padding:18px 14px}
+:where(.pg-metiers) .m .mea .pic {min-height:220px}
+:where(.pg-metiers) .sr-only {position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.e:where(.pg-metiers) ::selection {background:#C9A24A;color:#1C1C1C}
+.pg-me:where(.pg-metiers) .call-a {background:#FFF;color:#000;border-color:#C9A24A}
+.pg-me:where(.pg-metiers) .call-a .disk {background:#C9A24A;color:#000}
+.pg-me:where(.pg-metiers) .call-a .k {color:#7A6224}
+.pg-me:where(.pg-metiers) .call-a:hover {background:#C9A24A;color:#000}
+.pg-me:where(.pg-metiers) .call-a:hover .disk {background:#000;color:#C9A24A}
+.pg-me:where(.pg-metiers) .call-a:hover .k {color:rgba(0,0,0,.72)}
+@media (min-width:768px) and (max-width:1023px) {
+  .e:where(.pg-metiers) .cols {grid-template-columns:minmax(0,1fr)!important;row-gap:24px}
+  .e:where(.pg-metiers) .cols>* {grid-column:auto!important;grid-row:auto!important}
+  .e:where(.pg-metiers) .film .foot {grid-template-columns:minmax(0,1fr);row-gap:16px}
+  .e:where(.pg-metiers) .film .foot>* {grid-column:auto!important}
+  .e:where(.pg-metiers) .ph-h {height:auto!important}
+  .e:where(.pg-metiers) .bx {height:auto!important}
+  .e:where(.pg-metiers) .crumbs a, .e:where(.pg-metiers) .crumbs span {min-height:44px;align-items:center}
+  .e:where(.pg-metiers) .hdr .logo {min-height:44px;align-items:center}
+  .e:where(.pg-metiers) .film {height:auto!important}
+  .e:where(.pg-metiers) .me1 .shell {grid-template-columns:minmax(0,1fr);row-gap:24px}
+  .e:where(.pg-metiers) .me1 .shell>* {grid-column:auto!important}
+  .e:where(.pg-metiers) .me1 .pic {min-height:220px}
+  .e:where(.pg-metiers) .mep .stage {min-height:0;flex-direction:column}
+  .e:where(.pg-metiers) .mep .stage>img {position:relative}
+  .e:where(.pg-metiers) .mep .card {position:relative;right:auto;top:auto;bottom:auto;transform:none;width:auto}
+  .e:where(.pg-metiers) .mep .spec>div {grid-template-columns:minmax(0,1fr)}
+  .e:where(.pg-metiers) .me2 .pair {grid-template-columns:minmax(0,1fr)}
+  .e:where(.pg-metiers) .mea .ctab {grid-template-columns:minmax(0,1fr)}
+  .e:where(.pg-metiers) .mea form {grid-template-columns:minmax(0,1fr)}
+  .e:where(.pg-metiers) .mea .pic {min-height:220px}
+}
+@media (max-width:767px) {
+  .e:where(.pg-metiers) .shell {padding:0 16px}
+  .e:where(.pg-metiers) .sec {padding:56px 0}
+  .e:where(.pg-metiers) .sec-s {padding:44px 0}
+  .e:where(.pg-metiers) .cols {grid-template-columns:minmax(0,1fr)!important;row-gap:24px}
+  .e:where(.pg-metiers) .cols>* {grid-column:auto!important;grid-row:auto!important}
+  .e:where(.pg-metiers) .t-display {font-size:56px}
+  .e:where(.pg-metiers) .stat {font-size:72px}
+  .e:where(.pg-metiers) .t-h1 {font-size:38px;line-height:1;letter-spacing:-0.03em}
+  .e:where(.pg-metiers) .t-h2 {font-size:32px;line-height:1.02;letter-spacing:-0.03em}
+  .e:where(.pg-metiers) .t-h3 {font-size:24px}
+  .e:where(.pg-metiers) .t-statement {font-size:26px}
+  .e:where(.pg-metiers) .t-lead {font-size:16px}
+  .e:where(.pg-metiers) .btn {width:100%}
+  .e:where(.pg-metiers) .hide-m {display:none!important}
+  .e:where(.pg-metiers) .only-d {display:none!important}
+  .e:where(.pg-metiers) .only-m {display:block}
+  .e:where(.pg-metiers) .film {margin:8px 8px 0;border-radius:10px}
+  .e:where(.pg-metiers) .film .foot {grid-template-columns:minmax(0,1fr);padding:24px 16px 28px;row-gap:16px}
+  .e:where(.pg-metiers) .film .foot>* {grid-column:auto!important}
+  .e:where(.pg-metiers) .ph-h {height:auto!important;aspect-ratio:4/3}
+  .e:where(.pg-metiers) .tl .lane {grid-template-columns:minmax(0,1fr)!important;row-gap:8px;padding:12px 0}
+  .e:where(.pg-metiers) .tl .lane>* {grid-column:auto!important}
+  .e:where(.pg-metiers) .hdr {height:64px;padding:0 12px 0 16px;gap:8px}
+  .e:where(.pg-metiers) .acts {flex-direction:column;align-items:stretch!important}
+  .e:where(.pg-metiers) .bx {height:auto!important}
+  .e:where(.pg-metiers) .tl .axis {display:none!important}
+  .e:where(.pg-metiers) .row5 {grid-template-columns:72px 1fr!important;row-gap:8px!important}
+  .e:where(.pg-metiers) .row5>span:nth-child(3) {grid-column:1 / -1}
+  .e:where(.pg-metiers) .row5>span:nth-child(4), .e:where(.pg-metiers) .row5>span:nth-child(5) {display:none}
+  .e:where(.pg-metiers) .crumbs a, .e:where(.pg-metiers) .crumbs span {min-height:44px;display:inline-flex;align-items:center}
+  .e:where(.pg-metiers) .hdr .logo {min-height:44px;display:inline-flex;align-items:center}
+  .e:where(.pg-metiers) .hdr .call-a.sm, .e:where(.pg-metiers) .hdr button {height:44px!important}
+  .e:where(.pg-metiers) .acts .call-a {justify-content:flex-start}
+  .e:where(.pg-metiers) .film {height:auto!important}
+  .e:where(.pg-metiers) .film .pic {height:300px;flex:none}
+  .e:where(.pg-metiers) .acc .body {padding:0 0 22px 0}
+  .e:where(.pg-metiers) .me1 {padding:20px 0 40px}
+  .e:where(.pg-metiers) .me1 .shell {grid-template-columns:minmax(0,1fr);row-gap:24px}
+  .e:where(.pg-metiers) .me1 .shell>* {grid-column:auto!important}
+  .e:where(.pg-metiers) .me1 h1 {font-size:38px;margin-top:20px}
+  .e:where(.pg-metiers) .me1 .lead {font-size:16px}
+  .e:where(.pg-metiers) .me1 .chooser {padding:16px 12px 8px;margin-top:24px}
+  .e:where(.pg-metiers) .me1 .chooser a {grid-template-columns:minmax(0,1fr) 40px}
+  .e:where(.pg-metiers) .me1 .chooser a .chips {display:none}
+  .e:where(.pg-metiers) .me1 .pic {min-height:220px}
+  .pg-me:where(.pg-metiers) h2.big {font-size:32px}
+  .e:where(.pg-metiers) .mep .stage {min-height:0;display:flex;flex-direction:column;background:var(--ciel-2)}
+  .e:where(.pg-metiers) .mep .stage>img {position:relative;height:240px}
+  .e:where(.pg-metiers) .mep .card {position:relative;right:auto;top:auto;bottom:auto;transform:none;width:auto;margin:-36px 10px 10px;padding:24px 18px}
+  .e:where(.pg-metiers) .mep .spec>div {grid-template-columns:minmax(0,1fr);gap:8px}
+  .e:where(.pg-metiers) .mep .card .btn {margin-top:24px;width:100%}
+  .e:where(.pg-metiers) .me2 .pair {grid-template-columns:minmax(0,1fr)}
+  .e:where(.pg-metiers) .me2 .ph {height:220px}
+  .e:where(.pg-metiers) .me2 .tx {padding:22px 18px}
+  .e:where(.pg-metiers) .me2 h2 {font-size:28px}
+  .e:where(.pg-metiers) .mea .ctab {grid-template-columns:minmax(0,1fr);padding:24px 14px}
+  .e:where(.pg-metiers) .mea form {grid-template-columns:minmax(0,1fr);padding:18px 14px}
+  .e:where(.pg-metiers) .mea .pic {min-height:220px}
+}
+@media (max-width:767px) {
+  /* Les trois cartes métier ont la même photo, les mêmes marges et le même titre. */
+  .e:where(.pg-metiers) .mep .stage {background:#FFF;box-shadow:0 30px 70px -55px rgba(0,41,52,.5)}
+  .e:where(.pg-metiers) .mep .stage>img {height:220px}
+  .e:where(.pg-metiers) .mep .card {margin:0;padding:22px 18px;border-radius:0;box-shadow:none}
+  .e:where(.pg-metiers) .mep .card h2.big {font-size:28px;line-height:1.05;letter-spacing:-0.025em}
+  .e:where(.pg-metiers) .me1 .chooser {padding:20px 18px 10px}
+  .e:where(.pg-metiers) .mea .ctab {padding:24px 18px}
+  .e:where(.pg-metiers) .mea form {padding:18px}
+  .e:where(.pg-metiers) .mea form .row {flex-direction:column-reverse;align-items:stretch;gap:12px}
+}
+:where(.pg-metiers) .mep .card h2.big {font-size:44px}
+/* Le texte des lignes s'aligne sur le titre ; seul le fond au survol déborde. */
+:where(.pg-metiers) .me1 .chooser a {margin:0 -8px}
+:where(.pg-metiers) .me1 .chooser p, :where(.pg-metiers) .mep .lead, :where(.pg-metiers) .me2 p, :where(.pg-metiers) .mea .lead {text-wrap:wrap}

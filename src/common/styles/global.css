@@ -1,0 +1,42 @@
+/* Réglages globaux propres à l'application (le reste vient de base.css et interactions.css). */
+
+/* Lien d'évitement : visible seulement au clavier. */
+.skip {
+  position: absolute;
+  left: 16px;
+  top: -64px;
+  z-index: 100;
+  padding: 10px 16px;
+  background: #002934;
+  color: #fff;
+  font: 500 14px/1.2 Montserrat, Arial, sans-serif;
+  border-radius: 6px;
+  text-decoration: none;
+}
+.skip:focus {
+  top: 16px;
+}
+
+/* Fondu à chaque changement de page. */
+.page-in {
+  animation: vt-in 0.36s var(--ease-out) both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .page-in {
+    animation: none;
+  }
+}
+
+/* Bouton d'envoi pendant l'envoi. */
+.e button.btn[aria-disabled="true"] {
+  cursor: progress;
+}
+
+/* Champ piège des formulaires : hors écran. */
+.hp {
+  position: absolute !important;
+  left: -10000px !important;
+  width: 1px !important;
+  height: 1px !important;
+  overflow: hidden !important;
+}

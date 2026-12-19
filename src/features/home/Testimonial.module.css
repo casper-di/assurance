@@ -1,7 +1,0 @@
-.grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gutter); }
-.label { grid-column: 1 / span 4; padding-top: 10px; }
-.fig { grid-column: 5 / span 7; }
-.cap { margin-top: 28px; font-size: 14px; }
-.cap strong { font-weight: 500; }
-.cap span { font-family: var(--font-serif); font-style: italic; color: var(--color-text-muted); }
-@media (max-width: 1023px) { .grid { display: block; } .fig { margin-top: 16px; } }
